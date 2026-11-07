@@ -1,0 +1,96 @@
+# Legal sources the catalog was built from. `check_for_updates` re-fetches each one and
+# compares a hash of its normalised text with `sha256`. A change means "a human must
+# re-read this and review the catalog" - it never edits the catalog automatically.
+#
+# kind: official  = Gazette / ministry / PIB / India Code (authoritative)
+#       secondary = third-party reproduction (useful, but verify against the Gazette)
+#
+# Many official hosts return HTTP 403 to automated clients. The checker reports that as
+# "blocked" and does NOT try to evade it; check those manually (see `manual_check`).
+# `sha256: null` = no baseline yet; run `python -m dpdp_mcp.sources --baseline`.
+
+sources:
+- id: meity-rules-pdf
+  kind: official
+  covers: Full text, DPDP Rules 2025 (G.S.R. 846(E))
+  url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  manual_check: true
+  verified_manually: 'sha256 eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08 (PDF saved from this URL), read 2026-11-05'
+  sha256: null
+- id: pib-rules-note
+  kind: official
+  covers: PIB press note on notification and phasing
+  url: https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=156054&ModuleId=3&reg=3&lang=1
+  manual_check: true
+  sha256: null
+- id: indiacode-act
+  kind: official
+  covers: DPDP Act 2023 and corrigenda listing (India Code)
+  url: https://www.indiacode.nic.in/handle/123456789/22037?view_type=browse
+  manual_check: true
+  sha256: null
+- id: dpdpa-index
+  kind: secondary
+  covers: Rule index and per-rule commencement dates
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_0.htm
+  sha256: 6270f2e27bb0d063022d4931dfa1977ef2b97fe2ce3df12bb3aa76d65818cf2c
+- id: dpdpa-rule-1
+  kind: secondary
+  covers: Rule 1 commencement
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_1..htm
+  sha256: 957042d2dda543bccb9dcb5ed74c412466e58ed517713d34f4b55f6dcc9cefb7
+- id: dpdpa-rule-3
+  kind: secondary
+  covers: Rule 3 notice
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_3.htm
+  sha256: 63d5737b1d3187785d0d6c3ae04756c906e5281ad40943be1dfed533e34fb43e
+- id: dpdpa-rule-4
+  kind: secondary
+  covers: Rule 4 Consent Managers
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_4.htm
+  sha256: d85a05fe19e4e5587d3c7f85416fac22ad4106fd6b48fd59c337adfa2cc6a179
+- id: dpdpa-rule-6
+  kind: secondary
+  covers: Rule 6 security safeguards
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_6.htm
+  sha256: d79319728882c9969cb5741c643b8e0af1e2aba032feba764fb5dd69f1fbcd67
+- id: dpdpa-rule-7
+  kind: secondary
+  covers: Rule 7 breach intimation
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_7.htm
+  sha256: cdde86b2ef80be2ac7312ac6210ce42deceda6988481301982c8a32278073b28
+- id: dpdpa-rule-8
+  kind: secondary
+  covers: Rule 8 erasure + Third Schedule
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_8.htm
+  sha256: c17b6ba8d9a585f07ab1738854e549261f136d9b7ecfd33b61061d5d7556ab77
+- id: dpdpa-rule-9
+  kind: secondary
+  covers: Rule 9 contact information
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_9.htm
+  sha256: ad79ee57266b11ab3cb1e2c1ea13ac37b8ea313ff43c95fa8bef9d3dafec00e0
+- id: dpdpa-rule-10
+  kind: secondary
+  covers: Rule 10 verifiable parental consent
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_10.htm
+  sha256: 2fa9c2743855675a5cdbef9bac9721998f7542ad6a0770f825c4408119330720
+- id: dpdpa-rule-12
+  kind: secondary
+  covers: Rule 12 exemptions (children)
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_12.htm
+  sha256: 8fb5b785d21889958b0a24afef6434d5100a3b2f9fcde839932ba17c651a3fc0
+- id: dpdpa-rule-13
+  kind: secondary
+  covers: Rule 13 Significant Data Fiduciaries
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_13.htm
+  sha256: b2272a26158b8e25b7903e5d9f4242b13a9e0ef233dae4bacd54f2ff25577e33
+- id: dpdpa-rule-14
+  kind: secondary
+  covers: Rule 14 rights of Data Principals
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_14.htm
+  sha256: f015f960c2869b96309df984f125c46753e8f26a673fbc0b8e60a739286ff0b1
+- id: dpdpa-rule-15
+  kind: secondary
+  covers: Rule 15 transfers outside India
+  url: https://www.dpdpa.in/dpdpa_rules_2025/Rule_15.htm
+  sha256: 3ad19fb326609918d0aaadb33e3ebf9d01dd685a3104ba86d0893a07bf4ef919

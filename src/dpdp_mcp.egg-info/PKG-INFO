@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: dpdp-mcp
+Version: 0.5.0
+Summary: MCP server that scans a website for DPDP Act (India) readiness and reports gaps and uncovered rules
+Requires-Python: >=3.10
+Requires-Dist: mcp<2,>=1.2
+Requires-Dist: playwright>=1.40
+Requires-Dist: pyyaml>=6
+Requires-Dist: certifi
+Requires-Dist: pypdf>=4
+Requires-Dist: anthropic>=1.0
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"
+Requires-Dist: ruff; extra == "dev"

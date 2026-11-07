@@ -1,0 +1,68 @@
+# Legal interpretations built into the scanner. None of these is a settled fact: each is a reading of the law
+# that the checks depend on. `python -m dpdp_mcp.legal_review` challenges them; a real lawyer should decide them.
+
+assumptions:
+  - id: A01
+    claim: "Cookies, advertising IDs and similar online identifiers are 'personal data' when they relate to an identifiable individual, so tracking on a website falls within the Act."
+    affects: [CHK-014, CHK-015, CHK-016, CHK-021, CHK-023]
+    legal_basis: ["act:2", "act:3"]
+  - id: A02
+    claim: "Non-essential analytics and advertising trackers need consent BEFORE they fire, because no legitimate use under s.7 covers them. Firing them on page load is therefore a gap."
+    affects: [CHK-014, CHK-023]
+    legal_basis: ["act:4", "act:6", "act:7"]
+  - id: A03
+    claim: "'By continuing to use this site you accept cookies' is not valid consent, because s.6(1) requires a clear affirmative action."
+    affects: [CHK-015]
+    legal_basis: ["act:6"]
+  - id: A04
+    claim: "A cookie banner is a 'request for consent', so s.6(3) (plain language, language options, contact details) applies to it."
+    affects: [CHK-015]
+    legal_basis: ["act:6"]
+  - id: A05
+    claim: "A website's general privacy policy is the 'notice' under s.5 and Rule 3, so it can be assessed against every item in Rule 3."
+    affects: [CHK-002, CHK-003, CHK-004, CHK-005, CHK-006, CHK-025, CHK-026, CHK-027]
+    legal_basis: ["act:5", "rule:3"]
+  - id: A06
+    claim: "A privacy link elsewhere on the page (for example in the footer) is enough for a form to count as referencing the notice, although it is weaker than a notice at the point of collection."
+    affects: [CHK-018]
+    legal_basis: ["act:5", "rule:3"]
+  - id: A07
+    claim: "An OTP or mobile-verification step needs no notice of its own, because it confirms a number already given on the main form."
+    affects: [CHK-018]
+    legal_basis: ["act:5", "act:6"]
+  - id: A08
+    claim: "An English-only notice satisfies s.5(3) as long as the Data Principal has no other language need; Eighth Schedule language options are additional."
+    affects: [CHK-013]
+    legal_basis: ["act:5"]
+  - id: A09
+    claim: "A 'Grievance Officer' with an email address satisfies the Rule 9 duty to publish business contact information."
+    affects: [CHK-007, CHK-031]
+    legal_basis: ["rule:9", "act:8"]
+  - id: A10
+    claim: "Rule 14(3) requires the published grievance system to state a response period of ninety days or less."
+    affects: [CHK-022]
+    legal_basis: ["rule:14", "act:13"]
+  - id: A11
+    claim: "The s.9(3) ban on tracking and targeted advertising creates a risk for any site under-18s can reach, even if it is not directed at children."
+    affects: [CHK-012, CHK-021]
+    legal_basis: ["act:9", "rule:10", "rule:12"]
+  - id: A12
+    claim: "HTTPS and baseline security headers are partial evidence of 'reasonable security safeguards' under s.8(5) and Rule 6."
+    affects: [CHK-019, CHK-020, CHK-032]
+    legal_basis: ["act:8", "rule:6"]
+  - id: A13
+    claim: "The Act applies to a website scanned from India because it offers services to individuals in India, including where the organisation is based abroad."
+    affects: [CHK-001]
+    legal_basis: ["act:3"]
+  - id: A14
+    claim: "A notice should state retention periods or criteria, although neither s.5 nor Rule 3 lists retention among the notice contents."
+    affects: [CHK-009]
+    legal_basis: ["act:5", "act:8", "rule:3", "rule:8"]
+  - id: A15
+    claim: "A notice should disclose recipients and cross-border transfers, although neither s.5 nor Rule 3 lists them among the notice contents."
+    affects: [CHK-010, CHK-011]
+    legal_basis: ["act:5", "act:8", "act:16", "rule:3", "rule:15"]
+  - id: A16
+    claim: "Wording on public pages such as 'minor account' suggests under-18s use a service, so advertising trackers on that site raise a s.9(3) question. It is not proof that a child was tracked."
+    affects: [CHK-033]
+    legal_basis: ["act:9", "rule:10"]

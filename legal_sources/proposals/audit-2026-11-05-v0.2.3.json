@@ -1,0 +1,448 @@
+{
+  "status": "ok",
+  "audited_on": "2026-11-05",
+  "model": "claude-opus-5-5",
+  "catalog_version": "0.2.3",
+  "counts": {
+    "consistent": 37,
+    "discrepancy": 3,
+    "unverified": 0,
+    "not_audited": 0
+  },
+  "usage": {
+    "input_tokens": 7448,
+    "output_tokens": 5819,
+    "cache_read_input_tokens": 21238
+  },
+  "legal_sources": [
+    "dpdp-rules-2025-gsr846e (official)",
+    "dpdp-act-2023-dpdpa-com (secondary)"
+  ],
+  "results": [
+    {
+      "id": "R3",
+      "ref": "Rule 3",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Notice must be standalone; itemise the personal data; state specified purposes with a specific description of goods/services or uses; give a link and means to withdraw consent (as easy as giving it), exercise rights and complain to the Board",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R4",
+      "ref": "Rule 4 + First Schedule",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Consent Managers: Indian company, net worth at least Rs 2 crore, independent certification, cannot read shared data, records kept at least 7 years, Board registration",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R5",
+      "ref": "Rule 5 + Second Schedule",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Processing by the State for subsidies, benefits, services, certificates, licences, permits",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R6",
+      "ref": "Rule 6",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Minimum safeguards: encryption/obfuscation/masking/tokens; access control; logging, monitoring and review; backups/continuity; retain logs and data at least 1 year; safeguards in processor contracts; organisational measures",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R7",
+      "ref": "Rule 7",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Breach intimation: each affected Data Principal without delay (nature, extent, timing, consequences, mitigation, precautions, contact); Board without delay; detailed report to Board within 72 hours",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R8",
+      "ref": "Rule 8 + Third Schedule",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Erasure after inactivity for e-commerce (>=2 crore users), online gaming (>=50 lakh) and social media (>=2 crore) fiduciaries (3 years); 48-hour advance erasure notice; retain data and logs at least 1 year",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R9",
+      "ref": "Rule 9",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Prominently publish on website/app the business contact of the DPO or a person who can answer questions; mention it in every response to a rights communication",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R10",
+      "ref": "Rule 10",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Verifiable parental consent for children: verify the parent is an identifiable adult (18+) using reliable details held, or details/virtual token provided voluntarily (e.g. DigiLocker)",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R11",
+      "ref": "Rule 11",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Verifiable consent for persons with disabilities who have a lawful guardian",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R12",
+      "ref": "Rule 12 + Fourth Schedule",
+      "status": "discrepancy",
+      "issues": [
+        {
+          "type": "overstated",
+          "catalog_says": "Exemptions from children's-data obligations generally for the listed classes and purposes.",
+          "legal_text_says": "Rule 12 disapplies only sub-sections (1) and (3) of section 9 (verifiable parental consent; tracking/behavioural monitoring/targeted advertising). Section 9(2) is not exempted, and the exemptions are subject to the conditions in the Fourth Schedule.",
+          "quote": "The provisions of sub-sections (1) and (3) of section 9 of the Act shall not be applicable to processing of personal data of a child by such class of Data Fiduciaries as are specified in Part A of Fourth Schedule, subject to such conditions as are specified in the said Part.",
+          "quote_verified": true
+        }
+      ],
+      "current_title": "Exemptions from children's-data obligations for listed classes (health providers, educational institutions, child care, child transport) and purposes",
+      "suggested_title": "Exemptions from section 9(1) and 9(3) children's-data obligations (verifiable parental consent; tracking/behavioural monitoring/targeted ads) for Fourth Schedule classes (Part A) and purposes (Part B), subject to the conditions specified",
+      "suggested_manual": "Legal basis for any Fourth Schedule exemption relied on, evidence that the Part A/Part B conditions are met, and confirmation that section 9(2) still applies.",
+      "group": "rules"
+    },
+    {
+      "id": "R13",
+      "ref": "Rule 13",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Significant Data Fiduciaries: DPIA and audit every 12 months with report to Board; due diligence that algorithmic software does not risk Data Principals' rights; data localisation as specified by the Central Government",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R14",
+      "ref": "Rule 14",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Publish how to make rights requests (and any identifier needed); publish grievance system and respond within a reasonable period not exceeding 90 days; right to nominate",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R15",
+      "ref": "Rule 15",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Transfers outside India subject to requirements the Central Government specifies, including for transfers to foreign States or entities they control",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R16",
+      "ref": "Rule 16 + Second Schedule",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Exemption for research, archiving or statistical purposes subject to Second Schedule standards",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R17-21",
+      "ref": "Rules 17-21",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Constitution and functioning of the Data Protection Board (digital office)",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R22",
+      "ref": "Rule 22",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Appeals to the Appellate Tribunal (TDSAT)",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "rules"
+    },
+    {
+      "id": "R23",
+      "ref": "Rule 23 + Seventh Schedule",
+      "status": "discrepancy",
+      "issues": [
+        {
+          "type": "missing_obligation",
+          "catalog_says": "Only the duty to respond to information calls within the required time.",
+          "legal_text_says": "Rule 23(2) also allows the Central Government to require the fiduciary or intermediary not to disclose that it furnished the information, including to the affected Data Principal, without prior written permission of the authorised person.",
+          "quote": "the Central Government may require the Data Fiduciary or intermediary to not disclose such furnishing to affected Data Principal or any other person except with the previous permission, in writing, of the authorised person.",
+          "quote_verified": true
+        }
+      ],
+      "current_title": "Central Government may call for information from fiduciaries and intermediaries",
+      "suggested_title": "Central Government may call for information from fiduciaries and intermediaries (Seventh Schedule purposes) within a specified period, and may require non-disclosure of the request",
+      "suggested_manual": "Process for responding to information calls within the specified period, and for keeping a request confidential (including from affected Data Principals) where non-disclosure is directed under Rule 23(2).",
+      "group": "rules"
+    },
+    {
+      "id": "S4",
+      "ref": "Act s.4",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Lawful processing only with consent or a legitimate use",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S5",
+      "ref": "Act s.5",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Notice accompanying/preceding consent request, and notice to pre-commencement consenters",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S5-LANG",
+      "ref": "Act s.5(3)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Notice available in English or any Eighth Schedule language",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S6",
+      "ref": "Act s.6(1)-(3)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Consent is free, specific, informed, unconditional, unambiguous and limited to necessary data; request in plain language with language options and contact details",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S6-WITHDRAW",
+      "ref": "Act s.6(4)-(6)",
+      "status": "discrepancy",
+      "issues": [
+        {
+          "type": "missing_obligation",
+          "catalog_says": "Title covers only ease of withdrawal; manual evidence only tests the withdrawal flow and a generic 'back-end action', although the entry cites s.6(4)-(6).",
+          "legal_text_says": "s.6(6) requires the Data Fiduciary, within a reasonable time after withdrawal, to cease processing and to cause its Data Processors to cease processing, unless processing without consent is required or authorised by law. The entry does not mention ceasing processing or the processor obligation. (Source is an unofficial secondary copy.)",
+          "quote": "the Data Fiduciary shall, within a reasonable time, cease and cause its Data Processors to cease processing the personal data of such Data Principal unless such processing without her consent is required or authorised under the provisions of this Act",
+          "quote_verified": true
+        }
+      ],
+      "current_title": "Withdrawal of consent as easy as giving it",
+      "suggested_title": "Withdrawal of consent with ease comparable to giving it; processing (including by processors) ceases within a reasonable time",
+      "suggested_manual": "Test the in-account withdrawal flow, which should be comparable in ease to giving consent. Collect evidence that, within a reasonable time after withdrawal, the Data Fiduciary stops processing and causes its Data Processors to stop processing, unless the law requires or authorises continued processing.",
+      "group": "act"
+    },
+    {
+      "id": "S6-CM",
+      "ref": "Act s.6(7)-(9)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Consent Manager integration",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S7",
+      "ref": "Act s.7",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Legitimate uses without consent",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S8-2",
+      "ref": "Act s.8(2)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Processors engaged only under a valid contract",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S8-3",
+      "ref": "Act s.8(3)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Completeness, accuracy and consistency of data",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S8-4",
+      "ref": "Act s.8(4)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Appropriate technical and organisational measures",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S8-5",
+      "ref": "Act s.8(5)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Reasonable security safeguards against breach",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S8-6",
+      "ref": "Act s.8(6)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Breach intimation to Board and affected Data Principals",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S8-7",
+      "ref": "Act s.8(7)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Erase data (and have processors erase it) when consent is withdrawn or the purpose is served, unless law requires retention",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S8-9",
+      "ref": "Act s.8(9)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Publish contact details of DPO / person answering questions",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S8-10",
+      "ref": "Act s.8(10)",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Effective grievance redressal mechanism",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S9",
+      "ref": "Act s.9",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Verifiable parent/guardian consent for children and persons with a disability who have a lawful guardian; for children, no detrimental processing, tracking, behavioural monitoring or targeted ads",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S10",
+      "ref": "Act s.10",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Significant Data Fiduciary duties (India DPO, independent audit, DPIA)",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S11",
+      "ref": "Act s.11",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Right to access information about processing",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S12",
+      "ref": "Act s.12",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Right to correction, completion, updating and erasure",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S13",
+      "ref": "Act s.13",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Right of grievance redressal (before approaching the Board)",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S14",
+      "ref": "Act s.14",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Right to nominate",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S16",
+      "ref": "Act s.16",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Cross-border transfer restrictions",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    },
+    {
+      "id": "S17",
+      "ref": "Act s.17",
+      "status": "consistent",
+      "issues": [],
+      "current_title": "Exemptions (research, State, legal claims, etc.)",
+      "suggested_title": "",
+      "suggested_manual": "",
+      "group": "act"
+    }
+  ],
+  "note": "Proposals only. Review each discrepancy, then edit catalog.yaml. 'unverified' means the model alleged a problem but could not quote the law, so it should be ignored."
+}

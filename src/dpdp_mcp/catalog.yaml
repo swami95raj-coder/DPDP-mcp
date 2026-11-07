@@ -1,0 +1,464 @@
+# DPDP requirements catalog.
+#
+# provisions: every obligation we track (Act 2023 + Rules 2025), with whether a
+#             website scan can observe it. Provisions with no automated check are
+#             reported as "NOT COVERED" with the manual evidence a client must supply.
+#             Rule provisions carry `effective_from` so reports can say what is in force.
+# checks:     the automated tests, each mapped to the provisions it (partly) evidences.
+#
+# LEGAL REVIEW: still required. See meta.law_snapshot.verification_gaps for exactly
+# what was and was not checked against the source text.
+
+meta:
+  catalog_version: "0.3.3"
+  reviews:
+    - date: "2026-11-06"
+      method: "Approved by the user"
+      changed: [CHK-033]
+      basis: "s.9 and Rule 10, as stored. Assumption A16 records the inference. Marked under_legal_review because it builds on the disputed CHK-021"
+      note: "New check: signs of services for under-18s alongside advertising trackers. Never passes. Not a lawyer's review."
+    - date: "2026-11-06"
+      method: "Label only, with the user's decision to ask a lawyer first"
+      changed: [CHK-001, CHK-008, CHK-009, CHK-010, CHK-011, CHK-012, CHK-020, CHK-021, CHK-024]
+      basis: "AI legal review classed these as unsupported as legal gaps; see legal_sources/proposals/legal-review-2026-11-06-v0.3.1.md"
+      note: "under_legal_review adds a label and keeps them out of the PDF report's risk score. Check logic is unchanged. Not a lawyer's review."
+    - date: "2026-11-06"
+      method: "Approved by the user"
+      changed: [CHK-030]
+      basis: "s.9(1) and Rule 11 require verified guardian consent but do not say the notice must describe it"
+      note: "CHK-030 made advisory: it can no longer be reported as a fail or a gap. Not a lawyer's review."
+    - date: "2026-11-06"
+      method: "Eight checks added from the wording of the stored Gazette Rules and the Act copy"
+      changed: [CHK-025, CHK-026, CHK-027, CHK-028, CHK-029, CHK-030, CHK-031, CHK-032, R6, R11]
+      basis: "Rules 3, 6, 9, 11, 14 (OFFICIAL Gazette); s.9, s.13 (SECONDARY Act copy). Corrigendum G.S.R. 892(E) not yet read"
+      note: "R6 and R11 moved from manual to partial: a website gives some evidence. Not a lawyer's review."
+    - date: "2026-11-05"
+      method: "LLM audit (claude-opus-5-5) against the stored legal text; proposals approved by the user"
+      changed: [R11, R15]
+      basis: "OFFICIAL Gazette text (Rules 11 and 15); quotes verified in code, and the statutory references in the new R11 title checked against the Rule 11 text"
+      record: "legal_sources/proposals/audit-2026-11-05-v0.2.4.json"
+      note: "Not a lawyer's review."
+    - date: "2026-11-05"
+      method: "LLM audit (claude-opus-5-5) against the stored legal text; proposals approved by the user"
+      changed: [S6-WITHDRAW, R12, R23]
+      basis: "R12 and R23 from the OFFICIAL Gazette text; S6-WITHDRAW from the SECONDARY copy of the Act. Each change backed by a verbatim quote verified in code"
+      record: "legal_sources/proposals/audit-2026-11-05-v0.2.3.json"
+      note: "Found on the second and third audit passes, not the first: run the audit again after every change. Not a lawyer's review."
+    - date: "2026-11-05"
+      method: "LLM audit (claude-opus-5-5) against the stored legal text; proposals approved by the user"
+      changed: [S5, S5-LANG, S6, S8-7, S9]
+      basis: "Act text from the SECONDARY copy (dpdp-act-2023-dpdpa-com); each change backed by a verbatim quote verified in code"
+      record: "legal_sources/proposals/audit-2026-11-05-v0.2.2.json"
+      note: "S5 moved from automated to partial: s.5(2) notices to pre-commencement consenters cannot be seen on a website. Not a lawyer's review."
+  act: "Digital Personal Data Protection Act, 2023"
+  rules: "Digital Personal Data Protection Rules, 2025"
+  legal_review_status: "UNREVIEWED - must be validated by qualified counsel before client use"
+  law_snapshot:
+    verified_on: "2026-11-05"
+    rules_notification: "G.S.R. 846(E), dated 13 November 2025 (Gazette of India Extraordinary, No. 760; PIB's press note says 'notified 14 November', which is its own date)"
+    commencement:
+      - {rules: "1, 2, 17-21", effective: "2025-11-13", basis: "on publication in the Official Gazette"}
+      - {rules: "4",           effective: "2026-11-13", basis: "one year after publication"}
+      - {rules: "3, 5-16, 22, 23", effective: "2027-05-13", basis: "eighteen months after publication"}
+    act_commencement: >
+      Sections of the Act commence by a separate notification (reported as G.S.R. 843(E)); not verified here,
+      so Act provisions carry no effective_from date.
+    verified_against:
+      - "OFFICIAL: Gazette of India Extraordinary, G.S.R. 846(E), 13 Nov 2025, 41-page PDF from meity.gov.in (file sha256 eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08), checked on 2026-11-05. Confirmed verbatim: Rule 1 commencement; 72-hour breach report (7(2)(b)); 48-hour erasure notice and 1-year retention (8); 90-day grievance limit (14(3)); Consent Manager net worth Rs 2 crore and 7-year records (4); 12-month DPIA/audit, algorithmic due diligence and localisation clause (13); Rules 11, 15, 16, 22 wording; Third Schedule thresholds (2 crore / 50 lakh / 2 crore users, 3 years)."
+      - "OFFICIAL: PIB explainer dated 17 Nov 2025 (viewed in browser): 18-month phasing, 90-day response, contact-information duty, 4-member Board, TDSAT appeals."
+      - "SECONDARY: the Act's text from dpdpa.com (private site, file last modified 2025-11-15; stored as dpdp-act-2023-dpdpa-com), checked on 2026-11-05. Confirmed s.4(1), 5(1), 5(3), 6(1), 6(4), 6(7), 8(2)-(7), 8(9), 8(10), 9(1), 9(3), 10, 11-14, 16(1), 17 against its wording. NOT yet checked against the MeitY PDF."
+      - "SECONDARY cross-check: dpdpa.com's Rules PDF compared rule-by-rule with the Gazette copy on 2026-11-05: all 23 rules identical after ignoring layout (so it does not appear to apply any corrigendum, and agrees with the Gazette)."
+    verification_notes: >
+      The Gazette corrects one detail in the secondary copy: Rule 8(3) refers to the SEVENTH Schedule (not the
+      Third), and the Seventh Schedule is headed 'See rule 23(1) and 8(3)'.
+    verification_gaps: >
+      Not yet checked: (1) the corrigendum dated 11 Dec 2025 (G.S.R. 892(E)), which may alter the text above;
+      (2) any amendment or timeline change notified in 2026 (a shortening of the 18-month period was discussed
+      in Jan 2026; no notification was found); (3) the Act's text has been checked only against a private
+      mirror, not the MeitY PDF, and its commencement notification (G.S.R. 843(E)) has not been read; (4)
+      Schedules 1, 2, 4, 5, 6 were not read line by line. The catalog has not been reviewed by a lawyer.
+  note: >
+    Rules 2025 obligations commence in phases (see law_snapshot.commencement). Results are a readiness
+    assessment against the text as catalogued, not a statement of current legal liability.
+
+provisions:
+  # ---------------------------------------------------------------- Act 2023
+  - {id: S4,        ref: "Act s.4",        title: "Lawful processing only with consent or a legitimate use", assess: partial,
+     manual: "Record of the lawful ground for each processing purpose (consent vs s.7 legitimate use)."}
+  - {id: S5,        ref: "Act s.5",        title: "Notice accompanying/preceding consent request, and notice to pre-commencement consenters", assess: partial,
+     manual: "Notice text stating the personal data and purpose, how to exercise withdrawal (s.6(4)) and grievance (s.13) rights, and how to complain to the Board; evidence that Data Principals who consented before commencement were sent such a notice as soon as reasonably practicable."}
+  - {id: S5-LANG,   ref: "Act s.5(3)",     title: "Notice available in English or any Eighth Schedule language", assess: partial,
+     manual: "Confirm the Data Principal can choose to access the notice (including pre-commencement notices) in English or any language in the Eighth Schedule to the Constitution."}
+  - {id: S6,        ref: "Act s.6(1)-(3)", title: "Consent is free, specific, informed, unconditional, unambiguous and limited to necessary data; request in plain language with language options and contact details", assess: partial,
+     manual: "Consent screens for all flows, including web and mobile apps; proof consent is not bundled with service access; consent requests in clear, plain language, available in English or Eighth Schedule languages, and showing DPO or authorised contact details."}
+  - {id: S6-WITHDRAW, ref: "Act s.6(4)-(6)", title: "Withdrawal of consent with ease comparable to giving it; processing (including by processors) ceases within a reasonable time", assess: partial,
+     manual: "Test the in-account withdrawal flow, which should be comparable in ease to giving consent. Collect evidence that, within a reasonable time after withdrawal, the Data Fiduciary stops processing and causes its Data Processors to stop processing, unless the law requires or authorises continued processing."}
+  - {id: S6-CM,     ref: "Act s.6(7)-(9)", title: "Consent Manager integration", assess: manual,
+     why: "Whether a registered Consent Manager is used is not visible on a public website.",
+     manual: "Consent Manager registration details and integration documentation, if used."}
+  - {id: S7,        ref: "Act s.7",        title: "Legitimate uses without consent", assess: manual,
+     why: "Reliance on a legitimate use is an internal legal determination.",
+     manual: "Documented legitimate-use assessments per purpose."}
+  - {id: S8-2,      ref: "Act s.8(2)",     title: "Processors engaged only under a valid contract", assess: partial,
+     manual: "Data processing agreements with every processor."}
+  - {id: S8-3,      ref: "Act s.8(3)",     title: "Completeness, accuracy and consistency of data", assess: manual,
+     why: "Data quality controls are internal.",
+     manual: "Data quality procedures where data is used for decisions or shared."}
+  - {id: S8-4,      ref: "Act s.8(4)",     title: "Appropriate technical and organisational measures", assess: manual,
+     why: "Internal controls and governance cannot be observed externally.",
+     manual: "Information security policy, access-control and governance documentation."}
+  - {id: S8-5,      ref: "Act s.8(5)",     title: "Reasonable security safeguards against breach", assess: partial,
+     manual: "Penetration test reports, encryption-at-rest evidence, access logs, SOC2/ISO 27001 certificates. See also Rule 6."}
+  - {id: S8-6,      ref: "Act s.8(6)",     title: "Breach intimation to Board and affected Data Principals", assess: manual,
+     why: "Incident response and breach notification are internal processes.",
+     manual: "Incident response plan, breach register, notification templates and drill records. See also Rule 7."}
+  - {id: S8-7,      ref: "Act s.8(7)",     title: "Erase data (and have processors erase it) when consent is withdrawn or the purpose is served, unless law requires retention", assess: partial,
+     manual: "Retention schedule, deletion job evidence, erasure request logs, and evidence that processors erased data shared with them. See also Rule 8."}
+  - {id: S8-9,      ref: "Act s.8(9)",     title: "Publish contact details of DPO / person answering questions", assess: automated}
+  - {id: S8-10,     ref: "Act s.8(10)",    title: "Effective grievance redressal mechanism", assess: partial,
+     manual: "Grievance register and resolution-time records."}
+  - {id: S9,        ref: "Act s.9",        title: "Verifiable parent/guardian consent for children and persons with a disability who have a lawful guardian; for children, no detrimental processing, tracking, behavioural monitoring or targeted ads", assess: partial,
+     manual: "Age-gating and verifiable parental/guardian consent implementation inside the product; controls preventing tracking, behavioural monitoring, targeted advertising and other processing detrimental to children's well-being. See also Rules 10-12."}
+  - {id: S10,       ref: "Act s.10",       title: "Significant Data Fiduciary duties (India DPO, independent audit, DPIA)", assess: manual,
+     why: "SDF status is notified by the government; the duties are internal.",
+     manual: "SDF notification status, DPO appointment, audit and DPIA reports. See also Rule 13."}
+  - {id: S11,       ref: "Act s.11",       title: "Right to access information about processing", assess: partial,
+     manual: "Working access-request process and response-time evidence."}
+  - {id: S12,       ref: "Act s.12",       title: "Right to correction, completion, updating and erasure", assess: partial,
+     manual: "Working correction/erasure process and response-time evidence."}
+  - {id: S13,       ref: "Act s.13",       title: "Right of grievance redressal (before approaching the Board)", assess: partial,
+     manual: "Grievance handling records."}
+  - {id: S14,       ref: "Act s.14",       title: "Right to nominate", assess: partial,
+     manual: "Process for registering and honouring nominations."}
+  - {id: S16,       ref: "Act s.16",       title: "Cross-border transfer restrictions", assess: partial,
+     manual: "Data-flow map showing storage and transfer destinations, checked against Central Government requirements and sector rules (RBI, IRDAI, SEBI). See also Rule 15."}
+  - {id: S17,       ref: "Act s.17",       title: "Exemptions (research, State, legal claims, etc.)", assess: manual,
+     why: "Whether an exemption applies is a legal determination.",
+     manual: "Legal opinion on any claimed exemption."}
+
+  # -------------------------------------------------------------- Rules 2025
+  - {id: R3,   ref: "Rule 3", effective_from: "2027-05-13", assess: automated,
+     title: "Notice must be standalone; itemise the personal data; state specified purposes with a specific description of goods/services or uses; give a link and means to withdraw consent (as easy as giving it), exercise rights and complain to the Board"}
+  - {id: R4,   ref: "Rule 4 + First Schedule", effective_from: "2026-11-13", assess: manual,
+     title: "Consent Managers: Indian company, net worth at least Rs 2 crore, independent certification, cannot read shared data, records kept at least 7 years, Board registration",
+     why: "Not observable from a website.",
+     manual: "Registration, net-worth and independent-certification documents; conflict-of-interest policies; 7-year consent-record retention evidence."}
+  - {id: R5,   ref: "Rule 5 + Second Schedule", effective_from: "2027-05-13", assess: manual,
+     title: "Processing by the State for subsidies, benefits, services, certificates, licences, permits",
+     why: "Applies to State bodies and instrumentalities, not a website duty.",
+     manual: "Only relevant if the client is a State instrumentality; Second Schedule standards compliance."}
+  - {id: R6,   ref: "Rule 6", effective_from: "2027-05-13", assess: partial,
+     title: "Minimum safeguards: encryption/obfuscation/masking/tokens; access control; logging, monitoring and review; backups/continuity; retain logs and data at least 1 year; safeguards in processor contracts; organisational measures",
+     why: "Requires internal evidence beyond HTTPS and headers.",
+     manual: "Evidence for each of Rule 6(1)(a)-(g): encryption/tokenisation design, access-control config, access-log review, backup/restore tests, 1-year log retention settings, processor contract clauses."}
+  - {id: R7,   ref: "Rule 7", effective_from: "2027-05-13", assess: manual,
+     title: "Breach intimation: each affected Data Principal without delay (nature, extent, timing, consequences, mitigation, precautions, contact); Board without delay; detailed report to Board within 72 hours",
+     why: "Internal incident-response process.",
+     manual: "Breach response plan with the 72-hour Board report, notice templates covering Rule 7(1)(a)-(e), drill records."}
+  - {id: R8,   ref: "Rule 8 + Third Schedule", effective_from: "2027-05-13", assess: manual,
+     title: "Erasure after inactivity for e-commerce (>=2 crore users), online gaming (>=50 lakh) and social media (>=2 crore) fiduciaries (3 years); 48-hour advance erasure notice; retain data and logs at least 1 year",
+     why: "Internal operations; applicability depends on user numbers.",
+     manual: "Whether the client falls in a Third Schedule class; retention schedule; erasure-notice workflow (48 hours); 1-year retention of data, traffic data and logs for the purposes in the Seventh Schedule (Rule 8(3))."}
+  - {id: R9,   ref: "Rule 9", effective_from: "2027-05-13", assess: automated,
+     title: "Prominently publish on website/app the business contact of the DPO or a person who can answer questions; mention it in every response to a rights communication"}
+  - {id: R10,  ref: "Rule 10", effective_from: "2027-05-13", assess: manual,
+     title: "Verifiable parental consent for children: verify the parent is an identifiable adult (18+) using reliable details held, or details/virtual token provided voluntarily (e.g. DigiLocker)",
+     why: "Implementation sits behind login/onboarding.",
+     manual: "Parental-consent flow walkthrough and the identity/age verification method used."}
+  - {id: R11,  ref: "Rule 11", effective_from: "2027-05-13", assess: partial,
+     title: "Verifiable consent for persons with disabilities who have a lawful guardian: due diligence to verify the guardian is appointed by a court, a designated authority (RPwD Act s.15) or a local level committee (National Trust Act s.13)",
+     why: "Implementation sits behind login/onboarding.",
+     manual: "Guardian-consent flow, if such users are served, and evidence of how guardian appointment by a court, designated authority or local level committee is verified."}
+  - {id: R12,  ref: "Rule 12 + Fourth Schedule", effective_from: "2027-05-13", assess: manual,
+     title: "Exemptions from section 9(1) and 9(3) children's-data obligations (verifiable parental consent; tracking/behavioural monitoring/targeted ads) for Fourth Schedule classes (Part A) and purposes (Part B), subject to the conditions specified",
+     why: "Whether an exemption applies is a legal determination.",
+     manual: "Legal basis for any Fourth Schedule exemption relied on, evidence that the Part A/Part B conditions are met, and confirmation that section 9(2) still applies."}
+  - {id: R13,  ref: "Rule 13", effective_from: "2027-05-13", assess: manual,
+     title: "Significant Data Fiduciaries: DPIA and audit every 12 months with report to Board; due diligence that algorithmic software does not risk Data Principals' rights; data localisation as specified by the Central Government",
+     why: "Internal; depends on SDF notification.",
+     manual: "SDF status, annual DPIA and audit reports, algorithmic due-diligence records, localisation compliance."}
+  - {id: R14,  ref: "Rule 14", effective_from: "2027-05-13", assess: partial,
+     title: "Publish how to make rights requests (and any identifier needed); publish grievance system and respond within a reasonable period not exceeding 90 days; right to nominate",
+     manual: "Rights-request and grievance SLA evidence; proof responses are within 90 days."}
+  - {id: R15,  ref: "Rule 15", effective_from: "2027-05-13", assess: manual,
+     title: "Transfers outside India permitted, subject to meeting any requirements the Central Government specifies (by general or special order) for making personal data available to a foreign State or to persons/entities under its control or its agencies",
+     why: "Server-side data flows are not visible externally.",
+     manual: "Data-flow map identifying any onward availability to foreign States or their controlled entities/agencies; any applicable Central Government orders and evidence of compliance."}
+  - {id: R16,  ref: "Rule 16 + Second Schedule", effective_from: "2027-05-13", assess: manual,
+     title: "Exemption for research, archiving or statistical purposes subject to Second Schedule standards",
+     why: "Legal determination.",
+     manual: "Evidence the Second Schedule standards are met, if the exemption is used."}
+  - {id: R17-21, ref: "Rules 17-21", effective_from: "2025-11-13", assess: manual,
+     title: "Constitution and functioning of the Data Protection Board (digital office)",
+     why: "Governs the regulator, not a website duty.",
+     manual: "None (awareness only)."}
+  - {id: R22,  ref: "Rule 22", effective_from: "2027-05-13", assess: manual,
+     title: "Appeals to the Appellate Tribunal (TDSAT)",
+     why: "Procedural right, not a website duty.",
+     manual: "None (awareness only)."}
+  - {id: R23,  ref: "Rule 23 + Seventh Schedule", effective_from: "2027-05-13", assess: manual,
+     title: "Central Government may call for information from fiduciaries and intermediaries (Seventh Schedule purposes) within a specified period, and may require non-disclosure of the request",
+     why: "Request-driven, not observable.",
+     manual: "Process for responding to information calls within the specified period, and for keeping a request confidential (including from affected Data Principals) where non-disclosure is directed under Rule 23(2)."}
+
+checks:
+  - id: CHK-001
+    under_legal_review: true
+    title: Privacy notice is discoverable from the site
+    method: dom
+    severity: high
+    provisions: [S5, R3]
+    remediation: "Link a DPDP-compliant privacy notice from the footer and from every form that collects personal data (Rule 3(c): give a specific link on the website/app)."
+  - id: CHK-002
+    title: Notice itemises the personal data collected
+    method: policy_text
+    requirement: "The notice gives an itemised description of the personal data being processed (the specific items, not just 'information')."
+    legal_basis: ["rule:3"]
+    severity: high
+    provisions: [S5, R3]
+    keywords: ["personal data we collect", "information we collect", "data we collect", "categories of (personal )?(data|information)", "we collect the following", "types of (personal )?(data|information)", "personal information (that )?we collect"]
+    remediation: "Rule 3(b)(i): give an itemised description of the personal data processed (e.g. name, phone, email, device data)."
+  - id: CHK-003
+    title: Notice states the specific purposes of processing
+    method: policy_text
+    requirement: "The notice states the specific purposes of processing, and a specific description of the goods, services or uses each purpose enables."
+    legal_basis: ["rule:3", "act:5"]
+    severity: high
+    provisions: [S5, S6, R3]
+    keywords: ["purposes? (of|for) (processing|which)", "we use (your|the) (personal )?(data|information)", "how we use", "used for the following purposes", "purpose of (collecting|processing)"]
+    remediation: "Rule 3(b)(ii): state each specified purpose, with a specific description of the goods/services or uses it enables."
+  - id: CHK-004
+    title: Notice explains how to exercise access / correction / erasure rights
+    method: policy_text
+    requirement: "The notice explains how a Data Principal can exercise the rights to access information, correction, completion, updating and erasure of their personal data, giving a concrete means (link, email, portal or form)."
+    legal_basis: ["rule:3", "rule:14", "act:11", "act:12"]
+    severity: high
+    provisions: [S11, S12, R3, R14]
+    keywords: ["right to (access|correct|erase|erasure|delet)", "(access|correct(ion)?|erasure|delet(e|ion)).{0,60}(your )?(personal )?(data|information)", "exercise (your )?rights", "data principal rights", "your rights"]
+    remediation: "Rules 3(c)(ii) and 14(1): describe the rights and publish a concrete means (email/form/portal, plus any identifier needed) to exercise them."
+  - id: CHK-005
+    title: Notice explains how to withdraw consent
+    method: policy_text
+    requirement: "The notice explains how a Data Principal can withdraw consent, with ease comparable to the ease of giving consent."
+    legal_basis: ["rule:3", "act:6"]
+    severity: high
+    provisions: [S6-WITHDRAW, R3]
+    keywords: ["withdraw(al)? (of )?(your )?consent", "withdraw (your )?consent", "revoke (your )?consent", "opt[- ]?out"]
+    remediation: "Rule 3(c)(i): explain how consent can be withdrawn, with ease comparable to giving it (s.6(4))."
+  - id: CHK-006
+    title: Notice tells users they can complain to the Data Protection Board of India
+    method: policy_text
+    requirement: "The notice tells the Data Principal how to make a complaint to the Data Protection Board of India."
+    legal_basis: ["rule:3"]
+    severity: medium
+    provisions: [S5, S13, R3]
+    keywords: ["data protection board", "dpb\\b", "board of india"]
+    remediation: "Rule 3(c)(iii): add how to make a complaint to the Data Protection Board of India."
+  - id: CHK-007
+    title: Contact of DPO / grievance officer is published with a working channel
+    method: policy_text
+    requirement: "The website publishes business contact information (name or designation, and an email address, phone number or form) of the Data Protection Officer, or of a person able to answer Data Principals' questions about the processing of their personal data."
+    legal_basis: ["rule:9", "act:8"]
+    severity: high
+    provisions: [S8-9, S8-10, S13, R9]
+    keywords: ["data protection officer", "\\bdpo\\b", "grievance (redressal )?officer", "grievance", "nodal officer"]
+    remediation: "Rule 9: prominently publish on the website/app the business contact (name/designation, email or phone) of the DPO or the person who answers Data Principals' questions."
+  - id: CHK-008
+    under_legal_review: true
+    title: Notice mentions the right to nominate
+    method: policy_text
+    requirement: "The notice mentions the right to nominate one or more individuals to exercise the Data Principal's rights."
+    legal_basis: ["rule:14", "act:14"]
+    severity: low
+    provisions: [S14, R14]
+    keywords: ["nominate", "nominee", "nomination"]
+    remediation: "Describe the right to nominate one or more individuals to exercise rights (s.14, Rule 14(4))."
+  - id: CHK-009
+    under_legal_review: true
+    title: Notice states retention period or criteria
+    method: policy_text
+    requirement: "The notice states how long personal data is retained, or the criteria used to decide, and/or when it is erased."
+    legal_basis: ["rule:8", "act:8"]
+    severity: medium
+    provisions: [S8-7]
+    keywords: ["retain", "retention", "stored for", "kept for", "as long as (necessary|required)", "delete.{0,40}after"]
+    remediation: "State how long each category of data is kept, or the criteria used. Align with Rule 8 (erasure periods, 1-year log retention) where applicable."
+  - id: CHK-010
+    under_legal_review: true
+    title: Notice discloses sharing with third parties / processors
+    method: policy_text
+    requirement: "The notice discloses that personal data is shared with third parties or Data Processors, and says who or which categories of recipient."
+    legal_basis: ["act:8"]
+    severity: medium
+    provisions: [S8-2]
+    keywords: ["third[- ]part(y|ies)", "service providers?", "processors?", "share (your )?(personal )?(data|information)", "disclos(e|ure)"]
+    remediation: "Disclose categories of recipients and processors that receive personal data."
+  - id: CHK-011
+    under_legal_review: true
+    title: Notice discloses cross-border transfers (or states data stays in India)
+    method: policy_text
+    requirement: "The notice states where personal data is stored or processed, and whether it is transferred outside India."
+    legal_basis: ["rule:15", "act:16"]
+    severity: medium
+    provisions: [S16]
+    keywords: ["outside india", "cross[- ]border", "international transfer", "transfer(red)? (of )?(your )?(personal )?(data|information) (to|outside)", "stored in india", "within india", "servers? (are |is )?(located )?in"]
+    remediation: "State where data is stored/processed and whether it is transferred outside India."
+  - id: CHK-012
+    under_legal_review: true
+    title: Notice addresses children's personal data (under 18)
+    method: policy_text
+    requirement: "The notice addresses the personal data of children (under 18): verifiable consent of a parent or guardian, and no tracking, behavioural monitoring or targeted advertising directed at children."
+    legal_basis: ["rule:10", "act:9"]
+    severity: medium
+    provisions: [S9, R10]
+    keywords: ["children", "minors?", "under (the age of )?18", "below 18", "parent(al)? (or legal )?(guardian|consent)", "verifiable parental"]
+    remediation: "State your policy on children's data, including verifiable parental consent (Rule 10) and the ban on tracking/targeted ads (s.9(3))."
+  - id: CHK-013
+    title: Notice or site offered in Indian languages (Eighth Schedule) or English
+    method: dom
+    severity: medium
+    provisions: [S5-LANG]
+    remediation: "Offer the notice in English and in the Eighth Schedule languages your users speak."
+  - id: CHK-014
+    title: No non-essential trackers or cookies fire before consent
+    method: network
+    severity: high
+    provisions: [S6, S4]
+    remediation: "Block analytics/advertising tags and cookies until the user opts in."
+  - id: CHK-015
+    title: Consent banner offers an equally accessible reject / manage option
+    method: dom
+    severity: high
+    provisions: [S6, S6-WITHDRAW]
+    remediation: "Add a 'Reject all' / 'Manage preferences' control as prominent as 'Accept'."
+  - id: CHK-016
+    title: Persistent way to change or withdraw cookie/consent choices
+    method: dom
+    severity: medium
+    provisions: [S6-WITHDRAW]
+    remediation: "Add a persistent 'Cookie settings' / 'Privacy choices' link (footer) to reopen consent choices."
+  - id: CHK-017
+    title: No pre-ticked consent checkboxes in forms
+    method: dom
+    severity: high
+    provisions: [S6]
+    remediation: "Consent must be an affirmative, unticked action."
+  - id: CHK-018
+    title: Forms collecting personal data link the notice / capture consent
+    method: dom
+    severity: high
+    provisions: [S5, S6, R3]
+    remediation: "Show or link the privacy notice and add an unticked consent control at each collection point."
+  - id: CHK-019
+    title: Site served over HTTPS
+    method: headers
+    severity: high
+    provisions: [S8-5]
+    remediation: "Serve all pages over HTTPS and redirect HTTP."
+  - id: CHK-020
+    under_legal_review: true
+    title: Baseline security headers (HSTS, X-Content-Type-Options, frame protection)
+    method: headers
+    severity: low
+    provisions: [S8-5]
+    remediation: "Set Strict-Transport-Security, X-Content-Type-Options and CSP frame-ancestors / X-Frame-Options."
+  - id: CHK-021
+    under_legal_review: true
+    title: Advertising / behavioural-tracking tags absent (children's data risk)
+    method: network
+    severity: medium
+    provisions: [S9]
+    remediation: "If the service may be used by under-18s, remove ad/behavioural trackers or gate them behind verified age checks."
+  - id: CHK-033
+    under_legal_review: true
+    title: Signs of services for under-18s, alongside advertising trackers
+    method: dom
+    severity: medium
+    provisions: [S9]
+    remediation: "If under-18s are served, keep advertising and behavioural tracking off those journeys and confirm how verifiable parental consent is obtained."
+  - id: CHK-023
+    title: Rejecting cookies actually stops trackers and tracking cookies (opt-in test)
+    method: interaction
+    severity: high
+    provisions: [S6, S4, S6-WITHDRAW]
+    remediation: "Honour the reject choice: do not load analytics/advertising tags or set tracking cookies after the user declines (s.6)."
+  - id: CHK-024
+    under_legal_review: true
+    title: The reject choice is remembered after a reload (opt-in test)
+    method: interaction
+    severity: medium
+    provisions: [S6, S6-WITHDRAW]
+    remediation: "Store the user's choice (cookie/local storage) so the banner does not reappear or re-prompt on every visit."
+  - id: CHK-022
+    title: "Notice states a response time for rights requests / grievances (Rule 14(3) allows at most 90 days)"
+    method: policy_text
+    requirement: "The notice or grievance process commits to responding to rights requests or grievances within a stated period that does not exceed ninety days."
+    legal_basis: ["rule:14"]
+    severity: medium
+    provisions: [S8-10, S13, R14]
+    keywords: ["within\\s+(\\d{1,3}|seven|ten|fifteen|thirty|forty[- ]five|sixty|ninety)\\s*(\\(\\d+\\)\\s*)?(calendar\\s+|business\\s+|working\\s+)?days", "ninety days", "not exceeding \\d+ days"]
+    remediation: "Rule 14(3): publish the grievance system and commit to a response period not exceeding 90 days."
+  - id: CHK-025
+    title: Notice can be understood on its own
+    method: policy_text
+    requirement: "The notice can be understood independently of any other information: the essentials are in the notice itself and are not left to other documents, terms or pages."
+    legal_basis: ["rule:3"]
+    severity: medium
+    provisions: [S5, R3]
+    remediation: "Rule 3(a): put the essentials in the notice itself instead of relying on other documents or pages."
+  - id: CHK-026
+    title: Notice is in clear and plain language
+    method: policy_text
+    requirement: "The notice gives, in clear and plain language, a fair account of the details needed for specific and informed consent, without relying on dense legal drafting or vague catch-all wording."
+    legal_basis: ["rule:3", "act:6"]
+    severity: medium
+    provisions: [S5, S6, R3]
+    remediation: "Rule 3(b): rewrite the notice in clear, plain language that gives a fair account of the processing."
+  - id: CHK-027
+    title: Notice gives the actual link for withdrawing consent, exercising rights and complaining
+    method: policy_text
+    requirement: "The notice gives the particular communication link to the website or app (and describes any other means) for withdrawing consent, exercising rights and complaining to the Board. All three purposes are needed for 'met'."
+    legal_basis: ["rule:3"]
+    severity: high
+    provisions: [S5, S6-WITHDRAW, R3]
+    remediation: "Rule 3(c): give the specific link (and any other means) for withdrawing consent, exercising rights and complaining to the Board."
+  - id: CHK-028
+    title: Published details of what is needed to identify the person making a rights request
+    method: policy_text
+    requirement: "The website publishes the particulars, if any, needed to identify a Data Principal making a rights request, such as a username, customer ID, application number, email or mobile number."
+    legal_basis: ["rule:14"]
+    keywords: ["customer (id|identification)", "username", "identifier", "reference number", "proof of identity", "verify your identity"]
+    severity: low
+    provisions: [S11, S12, R14]
+    remediation: "Rule 14(1)(b): publish the username or other identifier a person must give to make a rights request."
+  - id: CHK-029
+    title: Grievance redressal process is described
+    method: policy_text
+    requirement: "The website describes readily available means of grievance redressal: how a Data Principal raises a grievance about the handling of their personal data or their rights, and who handles it."
+    legal_basis: ["rule:14", "act:13"]
+    keywords: ["grievance", "complaints? (procedure|process|handling)", "raise a complaint", "escalat"]
+    severity: medium
+    provisions: [S8-10, S13, R14]
+    remediation: "s.13(1), Rule 14(3): describe how to raise a grievance and who handles it."
+  - id: CHK-030
+    title: Notice addresses persons with a disability who have a lawful guardian
+    advisory: true
+    method: policy_text
+    requirement: "The notice addresses personal data of persons with a disability who have a lawful guardian, including the guardian's verifiable consent."
+    legal_basis: ["rule:11", "act:9"]
+    keywords: ["lawful guardian", "persons? with (a )?disabilit"]
+    severity: low
+    provisions: [S9, R11]
+    remediation: "Good practice: say how verifiable consent from a lawful guardian is obtained and how the guardian is verified. s.9(1) and Rule 11 require that verification, but don't say the notice must describe it."
+  - id: CHK-031
+    title: Rights and grievance contact is linked directly from the homepage
+    method: dom
+    severity: medium
+    provisions: [S8-9, R9, R14]
+    remediation: "Rules 9 and 14: prominently publish the DPO/grievance contact and the means to make rights requests, for example with a direct footer link."
+  - id: CHK-032
+    title: No unencrypted requests, and forms are not submitted over plain HTTP
+    method: network
+    severity: medium
+    provisions: [S8-5, R6]
+    remediation: "Rule 6(1)(a): load every resource over HTTPS and submit every form over HTTPS."

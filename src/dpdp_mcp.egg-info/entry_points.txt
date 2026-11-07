@@ -1,0 +1,2 @@
+[console_scripts]
+dpdp-mcp = dpdp_mcp.server:main

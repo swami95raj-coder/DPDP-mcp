@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><title>Bad Shop</title>
+<script>
+  // simulate a tracker firing before consent
+  document.cookie = "_ga=GA1.2.123; path=/";
+  document.cookie = "_fbp=fb.1.123; path=/";
+  fetch("https://www.google-analytics.com/g/collect?v=2").catch(()=>{});
+</script></head>
+<body>
+<h1>Bad Shop</h1>
+<div id="cookie-banner" style="position:fixed;bottom:0;left:0;right:0;background:#eee;padding:12px">
+  We use cookies to improve your experience. <button>Accept all</button>
+</div>
+<form action="/signup">
+  <input name="email" type="email" placeholder="Email">
+  <input name="phone" type="tel" placeholder="Phone">
+  <label><input type="checkbox" name="mkt" checked> Send me marketing offers</label>
+  <button>Sign up</button>
+</form>
+</body></html>

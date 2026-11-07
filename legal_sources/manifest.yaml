@@ -1,0 +1,70 @@
+# Legal source store manifest. Managed by dpdp_mcp.legal_store; safe to read, edit pending[] by hand.
+documents:
+- id: dpdp-rules-2025-gsr846e
+  title: Digital Personal Data Protection Rules, 2025 (G.S.R. 846(E))
+  issuer: Ministry of Electronics and Information Technology, Gazette of India Extraordinary No. 760
+  kind: official
+  doc_date: '2025-11-13'
+  url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  retrieved_on: '2026-11-05'
+  sha256: eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08
+  pages: 41
+  chars: 120754
+  notes: PDF saved by the user from the MeitY URL on 2026-11-05; text verified against the catalog. Does not include the 11 Dec 2025 corrigendum.
+- id: dpdp-act-2023-dpdpa-com
+  title: Digital Personal Data Protection Act, 2023 (copy from dpdpa.com)
+  issuer: dpdpa.com (private site run by Adv. (Dr.) Prashant Mali; NOT a government site)
+  kind: secondary
+  doc_date: '2023-08-11'
+  url: https://www.dpdpa.com/DPDPA_2023_official.pdf
+  retrieved_on: '2026-11-05'
+  sha256: 4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15
+  pages: 21
+  chars: 63701
+  notes: SECONDARY copy downloaded 2026-11-05 (file last-modified 2025-11-15). The site labels it 'official' but is privately run. Replace/verify with the MeitY PDF;
+    see pending dpdp-act-2023.
+pending:
+- id: dpdp-act-2023
+  priority: 1
+  title: Digital Personal Data Protection Act, 2023 (Act 22 of 2023)
+  issuer: Government of India (MeitY)
+  url: https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf
+  why: A SECONDARY copy (dpdpa.com, private site) is already stored as dpdp-act-2023-dpdpa-com and the catalog's Act citations were checked against it. Add the MeitY
+    PDF to confirm it is identical and to hold the primary text.
+  how: 'Open the URL in a normal browser, save the PDF, then run: python -m dpdp_mcp.legal_store add <file> --id dpdp-act-2023 ...'
+- id: dpdp-rules-corrigendum-gsr892e
+  priority: 1
+  title: Corrigendum to the DPDP Rules, 2025 (G.S.R. 892(E), 11 Dec 2025)
+  issuer: MeitY, Gazette of India Extraordinary
+  url: null
+  why: Listed on India Code; may change the Rules text already stored. Contents unknown.
+  how: Search 'G.S.R. 892(E)' on egazette.gov.in (Extraordinary, Part II Sec 3(i)) or the MeitY legal-framework page; save the PDF and add it.
+- id: dpdp-act-commencement-gsr843e
+  priority: 1
+  title: Notification bringing the DPDP Act into force in stages (reported as G.S.R. 843(E), 13 Nov 2025)
+  issuer: MeitY, Gazette of India Extraordinary
+  url: null
+  why: Needed to put verified effective_from dates on the Act's own sections (currently undated).
+  how: Search 'G.S.R. 843(E)' on egazette.gov.in; save the PDF and add it.
+- id: dpdp-amendments-2026
+  priority: 1
+  title: Any amendment or timeline-change notification issued in 2026
+  issuer: MeitY
+  url: null
+  why: A shortening of the 18-month period was discussed in Jan 2026; no notification was found, but this has not been confirmed against the Gazette.
+  how: Check the MeitY DPDP page and egazette.gov.in for 'Digital Personal Data Protection (Amendment) Rules' or a new commencement notification. If none, record
+    that in the catalog review log.
+- id: dpdp-draft-rules-2025-jan
+  priority: 3
+  title: Draft DPDP Rules, 2025 (3 Jan 2025) - historical, optional
+  issuer: MeitY (via PIB)
+  url: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202515481101.pdf
+  why: Only useful for seeing what changed between draft and final Rules.
+  how: Optional.
+- id: pib-explainer-2025-11-17
+  priority: 3
+  title: 'PIB explainer: DPDP Rules, 2025 Notified (17 Nov 2025)'
+  issuer: Press Information Bureau
+  url: https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=156054&ModuleId=3&reg=3&lang=1
+  why: Official plain-language summary; already read on 2026-11-05 and consistent with the Gazette. Not a legal text.
+  how: 'Optional: print the page to PDF in a browser and add it as kind=official.'

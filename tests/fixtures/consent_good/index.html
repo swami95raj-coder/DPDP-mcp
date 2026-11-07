@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><title>Honours choice</title></head><body>
+<h1>Shop</h1>
+<div id="cookie-banner" style="position:fixed;bottom:0;left:0;right:0;background:#eee;padding:12px">
+We use cookies only with your consent. <button id="acc">Accept all</button> <button id="rej">Reject all</button></div>
+<script>
+var KEY = "consent", b = document.getElementById("cookie-banner");
+function track(){ document.cookie = "_ga=GA1.2.9; path=/"; fetch("https://www.google-analytics.com/g/collect?v=2").catch(function(){}); }
+var saved = localStorage.getItem(KEY);
+if (saved) b.style.display = "none";
+if (saved === "accepted") track();
+document.getElementById("rej").onclick = function(){ localStorage.setItem(KEY, "rejected"); b.style.display = "none"; };
+document.getElementById("acc").onclick = function(){ localStorage.setItem(KEY, "accepted"); b.style.display = "none"; track(); };
+</script></body></html>

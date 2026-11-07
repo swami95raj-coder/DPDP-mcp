@@ -1,0 +1,893 @@
+source: dpdp-rules-2025-gsr846e
+source_sha256: eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08
+status: Text is verbatim from the PDF. 'testable' is an AI classification, not reviewed by a lawyer.
+clauses:
+- id: Rule 1(1)
+  rule: 1
+  text: These rules may be called the Digital Personal Data Protection Rules, 2025.
+  applies_to: none
+  testable: false
+  reason: Short title only; it places no duty on anyone.
+- id: Rule 1(2)
+  rule: 1
+  text: Rules 1, 2 and 17 to 21 shall come into force on the date of their publication in the Official Gazette.
+  applies_to: none
+  testable: false
+  reason: Commencement provision for Rules 1, 2 and 17 to 21.
+- id: Rule 1(3)
+  rule: 1
+  text: Rule 4 shall come into force one year after the date of publication of this Gazette.
+  applies_to: none
+  testable: false
+  reason: Commencement provision for Rule 4.
+- id: Rule 1(4)
+  rule: 1
+  text: Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the date of publication of this Gazette.
+  applies_to: none
+  testable: false
+  reason: Commencement provision for Rules 3, 5 to 16, 22 and 23.
+- id: Rule 2(1)(a)
+  rule: 2
+  text: In these rules, unless the context otherwise requires, – “Act” means the Digital Personal Data Protection Act, 2023
+    (22 of 2023);
+  applies_to: none
+  testable: false
+  reason: Definition of 'Act'; no obligation.
+- id: Rule 2(1)(b)
+  rule: 2
+  text: In these rules, unless the context otherwise requires, – “techno-legal measures” means as referred to under rules
+    20 and 22;
+  applies_to: none
+  testable: false
+  reason: Definition of 'techno-legal measures'; no obligation.
+- id: Rule 2(1)(c)
+  rule: 2
+  text: In these rules, unless the context otherwise requires, – “user account” means the online account registered by the
+    Data Principal with the Data Fiduciary, and includes any profiles, pages, handles, email address, mobile number and other
+    similar presences by means of which such Data Principal is able to access the services of such Data Fiduciary; and
+  applies_to: none
+  testable: false
+  reason: Definition of 'user account'; no obligation.
+- id: Rule 2(1)(d)
+  rule: 2
+  text: In these rules, unless the context otherwise requires, – “verifiable consent” means a consent as specified in rule
+    10 or 11.
+  applies_to: none
+  testable: false
+  reason: Definition of 'verifiable consent'; no obligation.
+- id: Rule 2(2)
+  rule: 2
+  text: The words and expressions used in these rules and not defined, but defined in the Act, shall have the same meanings
+    respectively assigned to them in the Act.
+  applies_to: none
+  testable: false
+  reason: Interpretation clause; no obligation.
+- id: Rule 3(a)
+  rule: 3
+  text: The notice given by the Data Fiduciary to the Data Principal shall— be presented and be understandable independently
+    of any other information that has been, is or may be made available by such Data Fiduciary;
+  applies_to: Data Fiduciary
+  testable: true
+  reason: A published privacy notice can be checked for whether it stands alone and is understandable without other material.
+- id: Rule 3(b)(i)
+  rule: 3
+  text: The notice given by the Data Fiduciary to the Data Principal shall— give, in clear and plain language, a fair account
+    of the details necessary to enable the Data Principal to give specific and informed consent for the processing of her
+    personal data, which shall include, at the minimum, — an itemised description of such personal data; and
+  applies_to: Data Fiduciary
+  testable: true
+  reason: A public notice can be checked for a clear, itemised list of the personal data collected.
+- id: Rule 3(b)(ii)
+  rule: 3
+  text: The notice given by the Data Fiduciary to the Data Principal shall— give, in clear and plain language, a fair account
+    of the details necessary to enable the Data Principal to give specific and informed consent for the processing of her
+    personal data, which shall include, at the minimum, — the specified purpose or purposes of, and specific description of
+    the goods or services to be provided or uses to be enabled by, such processing; and
+  applies_to: Data Fiduciary
+  testable: true
+  reason: A public notice can be checked for the specified purposes and a description of the goods, services or uses enabled.
+- id: Rule 3(c)(i)
+  rule: 3
+  text: The notice given by the Data Fiduciary to the Data Principal shall— give, the particular communication link for accessing
+    the website or app, or both, of such Data Fiduciary, and a description of other means, if any, using which such Data Principal
+    may— withdraw her consent, with the ease of doing so being comparable to that with which such consent was given;
+  applies_to: Data Fiduciary
+  testable: true
+  reason: A notice can be checked for a link and means to withdraw consent, and whether withdrawal is as easy as giving consent.
+- id: Rule 3(c)(ii)
+  rule: 3
+  text: The notice given by the Data Fiduciary to the Data Principal shall— give, the particular communication link for accessing
+    the website or app, or both, of such Data Fiduciary, and a description of other means, if any, using which such Data Principal
+    may— exercise her rights under the Act; and
+  applies_to: Data Fiduciary
+  testable: true
+  reason: A notice can be checked for a link and means to exercise Data Principal rights.
+- id: Rule 3(c)(iii)
+  rule: 3
+  text: The notice given by the Data Fiduciary to the Data Principal shall— give, the particular communication link for accessing
+    the website or app, or both, of such Data Fiduciary, and a description of other means, if any, using which such Data Principal
+    may— make a complaint to the Board.
+  applies_to: Data Fiduciary
+  testable: true
+  reason: A notice can be checked for a link or description of how to complain to the Board.
+- id: Rule 4(1)
+  rule: 4
+  text: A person who fulfils the conditions for registration of Consent Managers set out in Part A of First Schedule may apply
+    to the Board for registration as a Consent Manager by furnishing such particulars and such other information and documents
+    as the Board may publish in this behalf on its website.
+  applies_to: Consent Manager
+  testable: false
+  reason: Registration procedure for Consent Managers applying to the Board.
+- id: Rule 4(2)(a)
+  rule: 4
+  text: On receipt of such application, the Board may make such inquiry as it may deem fit to satisfy itself regarding fulfilment
+    of the conditions set out in Part A of First Schedule, and if it— is satisfied, register the applicant as a Consent Manager,
+    under intimation to the applicant, and publish on its website the particulars of such Consent Manager; or
+  applies_to: the Board
+  testable: false
+  reason: The Board's duty to register Consent Managers and publish their particulars.
+- id: Rule 4(2)(b)
+  rule: 4
+  text: On receipt of such application, the Board may make such inquiry as it may deem fit to satisfy itself regarding fulfilment
+    of the conditions set out in Part A of First Schedule, and if it— is not satisfied, reject the application and communicate
+    the reasons for the rejection to the applicant.
+  applies_to: the Board
+  testable: false
+  reason: The Board's duty to reject applications and give reasons.
+- id: Rule 4(3)
+  rule: 4
+  text: The Consent Manager shall have obligations as specified in Part B of First Schedule.
+  applies_to: Consent Manager
+  testable: false
+  reason: Places obligations on Consent Managers, not ordinary Data Fiduciaries.
+- id: Rule 4(4)
+  rule: 4
+  text: If the Board is of the opinion that a Consent Manager is not adhering to the conditions and obligations under this
+    rule,it may, after giving an opportunity of being heard, inform the Consent Manager of such non- adherence and direct
+    the Consent Manager to take measures to ensure adherence.
+  applies_to: the Board
+  testable: false
+  reason: The Board's power to direct non-adhering Consent Managers.
+- id: Rule 4(5)(a)
+  rule: 4
+  text: The Board may, if it is satisfied that it is necessary so to do in the interests of Data Principals, after giving
+    the Consent Manager an opportunity of being heard, by order, for reasons to be recorded in writing , — suspend or cancel
+    the registration of such Consent Manager; and
+  applies_to: the Board
+  testable: false
+  reason: The Board's power to suspend or cancel a Consent Manager's registration.
+- id: Rule 4(5)(b)
+  rule: 4
+  text: The Board may, if it is satisfied that it is necessary so to do in the interests of Data Principals, after giving
+    the Consent Manager an opportunity of being heard, by order, for reasons to be recorded in writing , — give such directions
+    as it may deem fit to that Consent Manager, to protect the interests of the Data Principals.
+  applies_to: the Board
+  testable: false
+  reason: The Board's power to give directions to Consent Managers.
+- id: Rule 4(6)
+  rule: 4
+  text: The Board may, for the purposes of this rule, require the Consent Manager to furnish such information as the Board
+    may call for.
+  applies_to: the Board
+  testable: false
+  reason: The Board's power to call for information from Consent Managers.
+- id: Rule 5(1)
+  rule: 5
+  text: Processing the personal data of a Data Principal under this rule shall be done following the standards specified in
+    Second Schedule.
+  applies_to: the State
+  testable: false
+  reason: Processing standards for the State and its instrumentalities when providing subsidies, benefits and similar services.
+- id: Rule 5(2)(a)
+  rule: 5
+  text: In this rule and the Second Schedule, the reference to any subsidy, benefit, service, certificate, licence or permit
+    that is provided or issued— under law shall be construed as a reference to provision or issuance of such subsidy, benefit,
+    service, certificate, licence or permit in exercise of any power of or the performance of any function by the State or
+    any of its instrumentalities under any law for the time being in force;
+  applies_to: none
+  testable: false
+  reason: Interpretation of 'under law'; no obligation.
+- id: Rule 5(2)(b)
+  rule: 5
+  text: In this rule and the Second Schedule, the reference to any subsidy, benefit, service, certificate, licence or permit
+    that is provided or issued— under policy shall be construed as a reference to provision or issuance of such subsidy, benefit,
+    service, certificate, licence or permit under any policy or instruction issued by the Central Government or a State Government
+    in exercise of its executive power; and
+  applies_to: none
+  testable: false
+  reason: Interpretation of 'under policy'; no obligation.
+- id: Rule 5(2)(c)(i)
+  rule: 5
+  text: In this rule and the Second Schedule, the reference to any subsidy, benefit, service, certificate, licence or permit
+    that is provided or issued— using public funds shall be construed as a reference to provision or issuance of such subsidy,
+    benefit, service, certificate, licence or permit by incurring expenditure on the same from, or with accrual of receipts
+    to, — in case of the Central Government or a State Government, the Consolidated Fund of India or the Consolidated Fund
+    of the State or the public account of India or the public account of the State; or
+  applies_to: none
+  testable: false
+  reason: Interpretation of 'public funds' for governments; no obligation.
+- id: Rule 5(2)(c)(ii)
+  rule: 5
+  text: In this rule and the Second Schedule, the reference to any subsidy, benefit, service, certificate, licence or permit
+    that is provided or issued— using public funds shall be construed as a reference to provision or issuance of such subsidy,
+    benefit, service, certificate, licence or permit by incurring expenditure on the same from, or with accrual of receipts
+    to, — in case of any local or other authority within the territory of India or under the control of the Government of
+    India or of any State, the fund or funds of such authority.
+  applies_to: none
+  testable: false
+  reason: Interpretation of 'public funds' for local authorities; no obligation.
+- id: Rule 6(1)(a)
+  rule: 6
+  text: A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing
+    undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data
+    breach, which shall include, at the minimum, — appropriate data security measures, such as securing of personal data through
+    encryption, obfuscation, masking or the use of virtual tokens mapped to that personal data;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Encryption, masking and similar safeguards are internal measures that public pages cannot verify.
+- id: Rule 6(1)(b)
+  rule: 6
+  text: A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing
+    undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data
+    breach, which shall include, at the minimum, — appropriate measures to control access to the computer resources used by
+    such Data Fiduciary or such a Data Processor, wherever applicable;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Access controls on computer resources are internal and not observable from a public website.
+- id: Rule 6(1)(c)
+  rule: 6
+  text: A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing
+    undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data
+    breach, which shall include, at the minimum, — visibility on the accessing of such personal data, through appropriate
+    logs, monitoring and review, for enabling detection of unauthorised access, its investigation and remediation to prevent
+    recurrence;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Access logging and monitoring are internal security controls not visible on public pages.
+- id: Rule 6(1)(d)
+  rule: 6
+  text: A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing
+    undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data
+    breach, which shall include, at the minimum, — reasonable measures for continued processing in the event of confidentiality,
+    integrity or availability of such personal data being compromised as a result of destruction or loss of access to personal
+    data or otherwise, such as by way of data-backups;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Backups and continuity measures are internal and cannot be checked from a website.
+- id: Rule 6(1)(e)
+  rule: 6
+  text: A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing
+    undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data
+    breach, which shall include, at the minimum, — for enabling the detection of unauthorised access, its investigation, remediation
+    to prevent recurrence and continued processing in the event of such a compromise, retain such logs and personal data for
+    a period of one year, unless compliance with any law for the time being in force requires otherwise;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Keeping logs and data for one year is an internal practice not shown publicly.
+- id: Rule 6(1)(f)
+  rule: 6
+  text: A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing
+    undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data
+    breach, which shall include, at the minimum, — appropriate provision in the contract entered into between such Data Fiduciary
+    and such a Data Processor, wherever applicable, for taking reasonable security safeguards; and
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Contract terms with Data Processors are private documents.
+- id: Rule 6(1)(g)
+  rule: 6
+  text: A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing
+    undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data
+    breach, which shall include, at the minimum, — appropriate technical and organisational measures to ensure effective observance
+    of security safeguards.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Technical and organisational measures are internal and not verifiable from public pages.
+- id: Rule 6(2)
+  rule: 6
+  text: In this rule, the expression “computer resource” shall have the same meaning as is assigned to it in Information Technology
+    Act, 2000 (21 of 2000).
+  applies_to: none
+  testable: false
+  reason: This is a definition that places no duty on anyone.
+- id: Rule 7(1)(a)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall, to the best of its knowledge, intimate to
+    each affected Data Principal, in a concise, clear and plain manner and without delay, through her user account or any
+    mode of communication registered by her with the Data Fiduciary, — a description of the breach, including its nature,
+    extent and the timing of its occurrence;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Breach notices go privately to affected individuals, not onto the public website.
+- id: Rule 7(1)(b)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall, to the best of its knowledge, intimate to
+    each affected Data Principal, in a concise, clear and plain manner and without delay, through her user account or any
+    mode of communication registered by her with the Data Fiduciary, — the consequences relevant to her, that are likely to
+    arise from the breach;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Breach notices go privately to affected individuals, not onto the public website.
+- id: Rule 7(1)(c)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall, to the best of its knowledge, intimate to
+    each affected Data Principal, in a concise, clear and plain manner and without delay, through her user account or any
+    mode of communication registered by her with the Data Fiduciary, — the measures implemented and being implemented by the
+    Data Fiduciary, if any, to mitigate risk;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Breach notices go privately to affected individuals, not onto the public website.
+- id: Rule 7(1)(d)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall, to the best of its knowledge, intimate to
+    each affected Data Principal, in a concise, clear and plain manner and without delay, through her user account or any
+    mode of communication registered by her with the Data Fiduciary, — the safety measures that she may take to protect her
+    interests; and
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Breach notices go privately to affected individuals, not onto the public website.
+- id: Rule 7(1)(e)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall, to the best of its knowledge, intimate to
+    each affected Data Principal, in a concise, clear and plain manner and without delay, through her user account or any
+    mode of communication registered by her with the Data Fiduciary, — business contact information of a person who is able
+    to respond on behalf of the Data Fiduciary, to queries, if any, of the Data Principal.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Breach notices go privately to affected individuals, not onto the public website.
+- id: Rule 7(2)(a)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall intimate to the Board, — without delay, a
+    description of the breach, including its nature, extent, timing and location of occurrence and the likely impact;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Breach reporting to the Board is a non-public communication.
+- id: Rule 7(2)(b)(i)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall intimate to the Board, — within seventy-two
+    hours of becoming aware of the breach, or within such longer period as the Board may allow on a request made in writing
+    in this behalf, — updated and detailed information in respect of such description;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Detailed breach reports to the Board are not public.
+- id: Rule 7(2)(b)(ii)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall intimate to the Board, — within seventy-two
+    hours of becoming aware of the breach, or within such longer period as the Board may allow on a request made in writing
+    in this behalf, — the broad facts related to the events, circumstances and reasons leading to the breach;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Detailed breach reports to the Board are not public.
+- id: Rule 7(2)(b)(iii)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall intimate to the Board, — within seventy-two
+    hours of becoming aware of the breach, or within such longer period as the Board may allow on a request made in writing
+    in this behalf, — measures implemented or proposed, if any, to mitigate risk;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Detailed breach reports to the Board are not public.
+- id: Rule 7(2)(b)(iv)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall intimate to the Board, — within seventy-two
+    hours of becoming aware of the breach, or within such longer period as the Board may allow on a request made in writing
+    in this behalf, — any findings regarding the person who caused the breach;
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Detailed breach reports to the Board are not public.
+- id: Rule 7(2)(b)(v)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall intimate to the Board, — within seventy-two
+    hours of becoming aware of the breach, or within such longer period as the Board may allow on a request made in writing
+    in this behalf, — remedial measures taken to prevent recurrence of such breach; and
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Detailed breach reports to the Board are not public.
+- id: Rule 7(2)(b)(vi)
+  rule: 7
+  text: On becoming aware of any personal data breach, the Data Fiduciary shall intimate to the Board, — within seventy-two
+    hours of becoming aware of the breach, or within such longer period as the Board may allow on a request made in writing
+    in this behalf, — a report regarding the intimations given to affected Data Principals.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Detailed breach reports to the Board are not public.
+- id: Rule 8(1)
+  rule: 8
+  text: A Data Fiduciary, who is of such class and is processing personal data for such corresponding purposes as are specified
+    in Third Schedule, shall erase such personal data, unless its retention is necessary for compliance with any law for the
+    time being in force, or, for the corresponding time period specified in the Third Schedule, if the Data Principal neither
+    approaches such Data Fiduciary for the performance of the specified purpose nor exercises her rights in relation to such
+    processing.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Erasure after inactivity is an internal process that applies only to classes listed in the Third Schedule.
+- id: Rule 8(2)
+  rule: 8
+  text: At least forty-eight hours before completion of the time period for erasure of personal data under this rule, the
+    Data Fiduciary shall inform the Data Principal that such personal data shall be erased upon completion of such period,
+    unless she logs into her user account or otherwise initiates contact with the Data Fiduciary for the performance of the
+    specified purpose or exercises her rights in relation to the processing of such personal data.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: The pre-erasure warning is sent to individuals and is not shown on public pages.
+- id: Rule 8(3)
+  rule: 8
+  text: 'Without prejudice to sub-rules (1) and (2), a Data Fiduciary shall retain, in respect of any processing of personal
+    data undertaken by it or on its behalf by a Data Processor, such personal data, associated traffic data and other logs
+    of the processing for a minimum period of one year from the date of such processing, for the purposes as specified in
+    the Seventh Schedule, after which the Data Fiduciary shall cause such personal data and logs to be erased, unless further
+    retention is required for compliance with any other law for the time being in force or notified by the Government. Illustration.
+    Case 1: X, a Data Principal purchases an e-book on an e-book platform Y. Once delivery is completed, the specified purpose
+    of processing is served. The platform Y must retain the order details, personal data, and logs of the processing (such
+    as order confirmation, payment, and delivery events) for at least one year from the date of the transaction, even if X
+    deletes her account. Case 2: X, a company engages a cloud service provider C as its Data Processor to host customer records.
+    X as the Data Fiduciary, is required to ensure that the C also retains the data and associated logs for at least one year
+    before erasure, unless any other applicable law requires a longer period.'
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Minimum retention of data and logs is an internal practice.
+- id: Rule 9
+  rule: 9
+  text: Every Data Fiduciary shall prominently publish on its website or app, and mention in every response to a communication
+    for the exercise of the rights of a Data Principal under the Act, the business contact information of the Data Protection
+    Officer, if applicable, or a person who is able to answer on behalf of the Data Fiduciary the questions of the Data Principal
+    about the processing of her personal data.
+  applies_to: Data Fiduciary
+  testable: true
+  reason: The website or app must prominently publish contact details of the DPO or a person who can answer data questions.
+- id: Rule 10(1)(a)
+  rule: 10
+  text: A Data Fiduciary shall adopt appropriate technical and organisational measures to ensure that verifiable consent of
+    the parent is obtained before the processing of any personal data of a child and shall observe due diligence, for checking
+    that the individual identifying herself as the parent is an adult who is identifiable if required in connection with compliance
+    with any law for the time being in force in India, by reference to— reliable details of identity and age of the individual
+    available with the Data Fiduciary; or
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Checking a parent's identity and age is an internal verification process.
+- id: Rule 10(1)(b)(i)
+  rule: 10
+  text: A Data Fiduciary shall adopt appropriate technical and organisational measures to ensure that verifiable consent of
+    the parent is obtained before the processing of any personal data of a child and shall observe due diligence, for checking
+    that the individual identifying herself as the parent is an adult who is identifiable if required in connection with compliance
+    with any law for the time being in force in India, by reference to— details of identity and age, voluntarily provided
+    — by the individual; or
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Checking a parent's identity and age is an internal verification process.
+- id: Rule 10(1)(b)(ii)
+  rule: 10
+  text: A Data Fiduciary shall adopt appropriate technical and organisational measures to ensure that verifiable consent of
+    the parent is obtained before the processing of any personal data of a child and shall observe due diligence, for checking
+    that the individual identifying herself as the parent is an adult who is identifiable if required in connection with compliance
+    with any law for the time being in force in India, by reference to— details of identity and age, voluntarily provided
+    — through a virtual token mapped to such details, which is issued by an authorised entity.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Checking a parent's identity and age is an internal verification process.
+- id: Rule 10(2)(a)
+  rule: 10
+  text: In this rule, the expression— “adult” shall mean an individual who has completed the age of eighteen years;
+  applies_to: none
+  testable: false
+  reason: This is a definition that places no duty on anyone.
+- id: Rule 10(2)(b)(i)
+  rule: 10
+  text: In this rule, the expression— “authorised entity" shall mean — an entity entrusted by law or by the Central Government
+    or by the State Government with the issuance of details of the identity and age or a virtual token mapped to such details;
+    or
+  applies_to: none
+  testable: false
+  reason: This is a definition that places no duty on anyone.
+- id: Rule 10(2)(b)(ii)
+  rule: 10
+  text: In this rule, the expression— “authorised entity" shall mean — a person appointed or permitted by the entity specified
+    under clause (i), for such issuance, and also includes details of identity and age or token made available and verified
+    by a Digital Locker Service Provider;
+  applies_to: none
+  testable: false
+  reason: This is a definition that places no duty on anyone.
+- id: Rule 10(2)(c)
+  rule: 10
+  text: 'In this rule, the expression— “Digital Locker service provider” shall mean such intermediary, including a body corporate
+    or an agency of the appropriate Government, as may be notified by the Central Government, in accordance with the rules
+    made in this regard under the Information Technology Act, 2000 (21 of 2000); Illustration. C is a child, P is a parent,
+    and DF is a Data Fiduciary. A user account of C is sought to be created on the online platform of DF, by processing the
+    personal data of C. Case 1: C informs DF that she is a child and declares P as her parent. DF shall enable P to identify
+    herself through its website, app or other appropriate means. P identifies herself as the parent and informs DF that she
+    is a registered user on DF’s platform and has previously made available her identity and age details to DF. Before processing
+    C’s personal data for the creation of her user account, DF shall check to confirm that it holds reliable identity and
+    age details of P and that P is an identifiable adult. Case 2: C informs DF that she is a child and declares P as her parent.
+    DF shall enable P to identify herself through its website, app or other appropriate means. P identifies herself as the
+    parent and informs DF that she herself is not a registered user on DF’s platform. Before processing C’s personal data
+    for the creation of her user account, DF shall, by reference to identity and age details issued by an entity entrusted
+    by law or the Government with maintenance of the said details or to a virtual token mapped to the identity and age, check
+    that P is an identifiable adult. P may voluntarily make such details available using the services of a Digital Locker
+    service provider. Case 3: P is opening an account for C and identifies herself as C’s parent and informs DF that she is
+    a registered user on DF’s platform and has previously made available her identity and age details to DF. Before processing
+    C’s personal data for the creation of her user account, DF shall check to confirm that it holds reliable identity and
+    age details of P and that P is an identifiable adult. Case 4: P is opening an account for C and identifies herself as
+    C’s parent and informs DF that she herself is not a registered user on DF’s platform. Before processing C’s personal data
+    for the creation of her user account, DF shall, by reference to identity and age details issued by an entity entrusted
+    by law or the Government with maintenance of the said details or to a virtual token mapped to the identity and age, check
+    that P is an identifiable adult. P may voluntarily make such details available using the services of a Digital Locker
+    service provider.'
+  applies_to: none
+  testable: false
+  reason: This is a definition with illustrations and places no duty on anyone.
+- id: Rule 11(1)
+  rule: 11
+  text: A Data Fiduciary, while obtaining verifiable consent from an individual identifying herself as the lawful guardian
+    of a person with disability, shall observe due diligence to verify that such guardian is appointed by a court of law,
+    or by a designated authority or by a local level committee, under the law applicable to guardianship.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Checking that a guardian was lawfully appointed is an internal due-diligence process.
+- id: Rule 11(2)(a)
+  rule: 11
+  text: In this rule, the expression— “designated authority” shall mean an authority designated under section 15 of the Rights
+    of Persons with Disabilities Act, 2016 (49 of 2016) to support persons with disabilities in exercise of their legal capacity;
+  applies_to: none
+  testable: false
+  reason: This defines 'designated authority' and places no duty on anyone.
+- id: Rule 11(2)(b)(i)
+  rule: 11
+  text: In this rule, the expression— “law applicable to guardianship” shall mean, — in relation to an individual who has
+    long term physical, mental, intellectual or sensory impairment which, in interaction with barriers, hinders her full and
+    effective participation in society equally with others and who despite being provided adequate and appropriate support
+    is unable to take legally binding decisions, the provisions of law contained in Rights of Persons with Disabilities Act,
+    2016 (49 of 2016) and the rules made thereunder; and
+  applies_to: none
+  testable: false
+  reason: This defines the guardianship law for persons with disabilities and imposes no duty.
+- id: Rule 11(2)(b)(ii)
+  rule: 11
+  text: In this rule, the expression— “law applicable to guardianship” shall mean, — in relation to a person who is suffering
+    from any of the conditions relating to autism, cerebral palsy, mental retardation or a combination of such conditions
+    and includes a person suffering from severe multiple disability, the provisions of law of the National Trust for the Welfare
+    of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999 (44 of 1999) and the rules
+    made thereunder;
+  applies_to: none
+  testable: false
+  reason: This defines the guardianship law under the National Trust Act and imposes no duty.
+- id: Rule 11(2)(c)
+  rule: 11
+  text: In this rule, the expression— “local level committee” shall mean a local level committee constituted under section
+    13 of the National Trust for the Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities
+    Act, 1999 (44 of 1999);
+  applies_to: none
+  testable: false
+  reason: This defines 'local level committee' and places no duty on anyone.
+- id: Rule 11(2)(d)(i)
+  rule: 11
+  text: In this rule, the expression— “person with disability” shall mean and include— an individual who has long term physical,
+    mental, intellectual or sensory impairment which, in interaction with barriers, hinders her full and effective participation
+    in society equally with others and who, despite being provided adequate and appropriate support, is unable to take legally
+    binding decisions; and
+  applies_to: none
+  testable: false
+  reason: This defines one category of 'person with disability' and imposes no duty.
+- id: Rule 11(2)(d)(ii)
+  rule: 11
+  text: In this rule, the expression— “person with disability” shall mean and include— an individual who is suffering from
+    any of the conditions relating to autism, cerebral palsy, mental retardation or a combination of any two or more of such
+    conditions and includes an individual suffering from severe multiple disability and who, despite being provided adequate
+    and appropriate support, is unable to take legally binding decisions.
+  applies_to: none
+  testable: false
+  reason: This defines another category of 'person with disability' and imposes no duty.
+- id: Rule 12(1)
+  rule: 12
+  text: The provisions of sub-sections (1) and (3) of section 9 of the Act shall not be applicable to processing of personal
+    data of a child by such class of Data Fiduciaries as are specified in Part A of Fourth Schedule, subject to such conditions
+    as are specified in the said Part.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: This exempts certain classes of Data Fiduciaries from child-data obligations rather than imposing a publishable
+    duty.
+- id: Rule 12(2)
+  rule: 12
+  text: The provisions of sub-sections (1) and
+  applies_to: Data Fiduciary
+  testable: false
+  reason: This is a truncated fragment of an exemption provision and imposes no verifiable duty.
+- id: Rule 12(3)
+  rule: 12
+  text: of section 9 of the Act shall not be applicable to processing of personal data of a child for such purposes as are
+    specified in Part B of Fourth Schedule , subject to such conditions as are specified in the said Part.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: This exempts child-data processing for specified purposes and imposes no website-verifiable duty.
+- id: Rule 13(1)
+  rule: 13
+  text: A Significant Data Fiduciary shall, once in every period of twelve months from the date on which it is notified as
+    such or is included in the class of Data Fiduciaries notified as such, undertake a Data Protection Impact Assessment and
+    an audit to ensure effective observance of the provisions of this Act and the rules made thereunder.
+  applies_to: Significant Data Fiduciary
+  testable: false
+  reason: The annual DPIA and audit duty falls on Significant Data Fiduciaries and is an internal process.
+- id: Rule 13(2)
+  rule: 13
+  text: A Significant Data Fiduciary shall cause the person carrying out the Data Protection Impact Assessment and audit to
+    furnish to the Board a report containing significant observations in the Data Protection Impact Assessment and audit.
+  applies_to: Significant Data Fiduciary
+  testable: false
+  reason: The audit report is furnished to the Board, not published, and the duty is on Significant Data Fiduciaries.
+- id: Rule 13(3)
+  rule: 13
+  text: A Significant Data Fiduciary shall observe due diligence to verify that technical measures including algorithmic software
+    adopted by it for hosting, display, uploading, modification, publishing, transmission, storage, updating or sharing of
+    personal data processed by it are not likely to pose a risk to the rights of Data Principals.
+  applies_to: Significant Data Fiduciary
+  testable: false
+  reason: Due diligence on algorithmic software is an internal duty of Significant Data Fiduciaries.
+- id: Rule 13(4)
+  rule: 13
+  text: A Significant Data Fiduciary shall undertake measures to ensure that personal data specified by the Central Government,
+    on the basis of the recommendations of a committee constituted by it, is processed subject to the restriction that the
+    personal data and the traffic data pertaining to its flow is not transferred outside the territory of India.
+  applies_to: Significant Data Fiduciary
+  testable: false
+  reason: The data localisation restriction applies to Significant Data Fiduciaries and cannot be seen from public pages.
+- id: Rule 13(5)
+  rule: 13
+  text: In this rule, “committee” means a committee constituted by the Central Government for the purpose of this rule, which
+    shall include officials from the Ministry of Electronics and Technology and may include officials from other Ministries
+    or Department of the Central Government.
+  applies_to: none
+  testable: false
+  reason: This defines 'committee' for the rule and imposes no duty.
+- id: Rule 14(1)(a)
+  rule: 14
+  text: For enabling Data Principals to exercise their rights under the Act, the Data Fiduciary and, where applicable, the
+    Consent Manager, shall prominently publish on its website or app, or both, as the case may be, — the details of the means
+    using which a Data Principal may make a request for the exercise of such rights; and
+  applies_to: Data Fiduciary
+  testable: true
+  reason: The Data Fiduciary must prominently publish on its website how Data Principals can request exercise of their rights.
+- id: Rule 14(1)(b)
+  rule: 14
+  text: For enabling Data Principals to exercise their rights under the Act, the Data Fiduciary and, where applicable, the
+    Consent Manager, shall prominently publish on its website or app, or both, as the case may be, — the particulars, if any,
+    such as the username or other identifier of such a Data Principal, which may be required to identify her under its terms
+    of service.
+  applies_to: Data Fiduciary
+  testable: true
+  reason: The Data Fiduciary must publish on its website the identifiers needed to identify a Data Principal making a rights
+    request.
+- id: Rule 14(2)
+  rule: 14
+  text: To exercise the rights of the Data Principal under the Act, she may make a request to the Data Fiduciary to whom she
+    has previously given consent for processing of her personal data, using the means and furnishing the particulars required
+    by such Data Fiduciary for the exercise of such rights.
+  applies_to: none
+  testable: false
+  reason: This describes how a Data Principal makes a request and places no publishing duty on the Data Fiduciary.
+- id: Rule 14(3)
+  rule: 14
+  text: Every Data Fiduciary and Consent Manager shall prominently publish on its website or app, or both, as the case may
+    be, within a reasonable period not exceeding ninety days under its grievance redressal system for responding to the grievances
+    of Data Principals and shall, for ensuring the effectiveness of the system in responding within such period, implement
+    appropriate technical and organisational measures.
+  applies_to: Data Fiduciary
+  testable: true
+  reason: The Data Fiduciary must prominently publish on its website the grievance response period, which may not exceed ninety
+    days.
+- id: Rule 14(4)
+  rule: 14
+  text: To exercise the rights of the Data Principal under the Act, she may, in accordance with the terms of service of the
+    Data Fiduciary and such law as may be applicable, nominate one or more individuals, using the means and furnishing the
+    particulars required by such Data Fiduciary for the exercise of such right.
+  applies_to: none
+  testable: false
+  reason: This grants the Data Principal a right to nominate and imposes no publishable duty.
+- id: Rule 14(5)
+  rule: 14
+  text: In this rule, the expression “identifier” shall mean any sequence of characters issued by the Data Fiduciary to identify
+    the Data Principal and includes a customer identification file number, customer acquisition form number, application reference
+    number, enrolment ID, email address, mobile number or licence number that enables such identification.
+  applies_to: none
+  testable: false
+  reason: This defines 'identifier' and imposes no duty.
+- id: Rule 15
+  rule: 15
+  text: Any personal data processed by a Data Fiduciary under the Act may be transferred outside the territory of India subject
+    to the restriction that the Data Fiduciary shall meet such requirements as the Central Government may, by general or special
+    order, specify in respect of making such personal data available to any foreign State, or to any person or entity under
+    the control of or any agency of such a State.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: Cross-border transfer requirements are internal and cannot be verified from public pages.
+- id: Rule 16
+  rule: 16
+  text: The provisions of the Act shall not apply to the processing of personal data necessary for research, archiving or
+    statistical purposes if it is carried on in accordance with the standards specified in Second Schedule.
+  applies_to: Data Fiduciary
+  testable: false
+  reason: This exempts research, archiving and statistical processing and imposes no website-verifiable duty.
+- id: Rule 17(1)
+  rule: 17
+  text: The Central Government shall constitute a Search-cum-Selection Committee, with the Cabinet Secretary as the chairperson
+    and the Secretaries to the Government of India in charge of the Department of Legal Affairs and the Ministry of Electronics
+    and Information Technology and two experts of repute having special knowledge or practical experience in a field which
+    in the opinion of the Central Government may be useful to the Board as members, to recommend individuals for appointment
+    as Chairperson.
+  applies_to: Central Government
+  testable: false
+  reason: This governs how the Central Government constitutes the selection committee for the Board Chairperson.
+- id: Rule 17(2)
+  rule: 17
+  text: The Central Government shall constitute a Search-cum-Selection Committee, with the Secretary to the Government of
+    India in the Ministry of Electronics and Information Technology as the chairperson and the Secretary to the Government
+    of India in charge of the Department of Legal Affairs, and two experts of repute having special knowledge or practical
+    experience in a field which in the opinion of the Central Government may be useful to the Board as members, to recommend
+    individuals for appointment as a Member other than the Chairperson.
+  applies_to: Central Government
+  testable: false
+  reason: This governs how the Central Government constitutes the selection committee for Board Members.
+- id: Rule 17(3)
+  rule: 17
+  text: The Central Government shall, after considering the suitability of individuals recommended by the Search-cum-Selection
+    Committee, appoint the Chairperson or other Member, as the case may be.
+  applies_to: Central Government
+  testable: false
+  reason: This covers the Central Government's appointment of the Chairperson and Members.
+- id: Rule 17(4)
+  rule: 17
+  text: No act or proceeding of the Search-cum-Selection Committee specified in sub-rules (1) and (2) of this rule shall be
+    called in question on the ground merely of the existence of any vacancy or absences in such committee or defect in its
+    constitution.
+  applies_to: none
+  testable: false
+  reason: This procedural validity provision for the selection committee imposes no duty.
+- id: Rule 18
+  rule: 18
+  text: The Chairperson and every other Member shall receive such salary and allowances and shall have such other terms and
+    conditions of service as are specified in Fifth Schedule.
+  applies_to: the Board
+  testable: false
+  reason: This sets the service conditions of Board members.
+- id: Rule 19(1)
+  rule: 19
+  text: The Chairperson shall fix the date, time and place of meetings of the Board, approve the items of agenda therefor,
+    and cause notice specifying the same to be issued under her signature or that of such other individual as the Chairperson
+    may authorise by general or special order in writing.
+  applies_to: the Board
+  testable: false
+  reason: This governs how the Board Chairperson convenes meetings.
+- id: Rule 19(2)
+  rule: 19
+  text: Meetings of the Board shall be chaired by the Chairperson and, in her absence, by such other Member as the Members
+    present at the meeting may choose from amongst themselves.
+  applies_to: the Board
+  testable: false
+  reason: This sets who chairs Board meetings.
+- id: Rule 19(3)
+  rule: 19
+  text: One-third of the membership of the Board shall be the quorum for its meetings.
+  applies_to: the Board
+  testable: false
+  reason: This sets the quorum for Board meetings.
+- id: Rule 19(4)
+  rule: 19
+  text: All questions which come up before any meeting of the Board shall be decided by a majority of the votes of Members
+    present and voting, and, in the event of an equality of votes, the Chairperson, or in her absence, the person chairing,
+    shall have a second or casting vote.
+  applies_to: the Board
+  testable: false
+  reason: Sets voting procedure for Board meetings, not a Data Fiduciary duty.
+- id: Rule 19(5)
+  rule: 19
+  text: If a Member has an interest in any item of business to be transacted at a meeting of the Board, she shall not participate
+    in or vote on the same and, in such a case, the decision on such item shall be taken by a majority of the votes of other
+    Members present and voting.
+  applies_to: the Board
+  testable: false
+  reason: Governs conflicts of interest of Board Members.
+- id: Rule 19(6)
+  rule: 19
+  text: In case an emergent situation warrants immediate action by the Board and it is not feasible to call a meeting of the
+    Board, the Chairperson may, while recording the reasons in writing, take such action as may be necessary, which shall
+    be communicated within seven days to all Members and laid before the Board for ratification at its next meeting.
+  applies_to: the Board
+  testable: false
+  reason: Covers emergency action by the Board Chairperson.
+- id: Rule 19(7)
+  rule: 19
+  text: If the Chairperson so directs, an item of business or issue which requires decision of the Board may be referred to
+    Members by circulation and such item may be decided with the approval of majority of the Members.
+  applies_to: the Board
+  testable: false
+  reason: Covers Board decisions taken by circulation.
+- id: Rule 19(8)
+  rule: 19
+  text: The Chairperson or any Member of the Board, or any individual authorised by it ,by a general or special order in writing,
+    may, under her signature, authenticate its order, direction or instrument.
+  applies_to: the Board
+  testable: false
+  reason: Covers authentication of Board orders.
+- id: Rule 19(9)
+  rule: 19
+  text: The inquiry by the Board shall be completed within a period of six months from the date of receipt of the intimation,
+    complaint, reference or direction under section 27 of the Act, unless such period is extended by it, for reasons to be
+    recorded in writing, for a further period not exceeding three months at a time.
+  applies_to: the Board
+  testable: false
+  reason: Sets a time limit for Board inquiries.
+- id: Rule 20
+  rule: 20
+  text: The Board shall function as a digital office, without prejudice to its power to summon and enforce the attendance
+    of any person and examine her on oath, may adopt techno-legal measures to conduct proceedings in a manner that does not
+    require physical presence of any individual.
+  applies_to: the Board
+  testable: false
+  reason: Requires the Board to operate as a digital office.
+- id: Rule 21(1)
+  rule: 21
+  text: The Board may, with previous approval of the Central Government, appoint such officers and employees as it may deem
+    necessary for the efficient discharge of its functions under the provisions of the Act.
+  applies_to: the Board
+  testable: false
+  reason: Covers the Board's appointment of staff.
+- id: Rule 21(2)
+  rule: 21
+  text: The terms and conditions of service of officers and employees of the Board shall be such as are specified in Sixth
+    Schedule.
+  applies_to: the Board
+  testable: false
+  reason: Sets service conditions for Board staff.
+- id: Rule 22(1)
+  rule: 22
+  text: Any person aggrieved by an order or direction of the Board, may prefer an appeal before the Appellate Tribunal, it
+    shall be filed in digital form as the Appellate Tribunal may decide.
+  applies_to: none
+  testable: false
+  reason: Is an appeal procedure for aggrieved persons, not a duty visible on a website.
+- id: Rule 22(2)
+  rule: 22
+  text: An appeal filed with the Appellate Tribunal shall be accompanied by fee of like amount as is applicable in respect
+    of an appeal filed under the Telecom Regulatory Authority of India Act, 1997 (24 of 1997), unless reduced or waived by
+    the Chairperson of the Appellate Tribunal at her discretion, and the same shall be payable digitally using the Unified
+    Payments Interface or such other payment system authorised by the Reserve Bank of India.
+  applies_to: none
+  testable: false
+  reason: Sets appeal fees and payment procedure.
+- id: Rule 22(3)(a)
+  rule: 22
+  text: The Appellate Tribunal— shall not be bound by the procedure laid down by the Code of Civil Procedure, 1908 (5 of 1908),
+    but shall be guided by the principles of natural justice and, subject to the provisions of the Act, may regulate its own
+    procedure; and
+  applies_to: none
+  testable: false
+  reason: Governs the Appellate Tribunal's own procedure.
+- id: Rule 22(3)(b)
+  rule: 22
+  text: The Appellate Tribunal— shall function as a digital office which, without prejudice to its power to summon and enforce
+    the attendance of any person and examine her on oath, may adopt techno-legal measures to conduct proceedings in a manner
+    that does not require physical presence of any individual.
+  applies_to: none
+  testable: false
+  reason: Requires the Appellate Tribunal to operate as a digital office.
+- id: Rule 23(1)
+  rule: 23
+  text: The Central Government may, for such purposes of the Act as are specified in Seventh Schedule, acting through the
+    corresponding authorised person specified in the said Schedule, require any Data Fiduciary or intermediary to furnish
+    such information as may be called for, within the specified period as may be given in such.
+  applies_to: the Central Government
+  testable: false
+  reason: A Data Fiduciary's duty to furnish information arises only on a government demand and cannot be seen on its public
+    pages.
+- id: Rule 23(2)
+  rule: 23
+  text: Where the disclosure of furnishing of information as referred to in sub-rule (1) is likely to prejudicially affect
+    the sovereignty and integrity of India or security of the State, the Central Government may require the Data Fiduciary
+    or intermediary to not disclose such furnishing to affected Data Principal or any other person except with the previous
+    permission, in writing, of the authorised person.
+  applies_to: the Central Government
+  testable: false
+  reason: A non-disclosure requirement on government request is internal and not visible publicly.
+- id: Rule 23(3)
+  rule: 23
+  text: For the purposes of this rule, the expression “intermediary” shall have the same meaning as assigned to it in the
+    Information Technology Act, 2000 (21 of 2000).
+  applies_to: none
+  testable: false
+  reason: Is a definition.

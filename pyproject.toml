@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpdp-mcp"
+version = "0.16.0"
+description = "MCP server that scans a website for DPDP Act (India) readiness and reports gaps and uncovered rules"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2","playwright>=1.40", "pyyaml>=6", "certifi", "pypdf>=4", "anthropic>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "ruff"]
+
+[project.scripts]
+dpdp-mcp = "dpdp_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dpdp_mcp = ["catalog.yaml", "sources.yaml", "assumptions.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["F", "E7", "E9", "B", "UP", "SIM", "RET", "PLE", "S"]
+ignore = ["S310", "S603", "S607", "E701", "E702", "E741", "UP017", "B007"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "E731", "SIM117"]

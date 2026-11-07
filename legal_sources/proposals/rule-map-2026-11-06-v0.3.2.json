@@ -1,0 +1,1154 @@
+{
+  "status": "ok",
+  "generated_on": "2026-11-06",
+  "model": "claude-opus-5-5",
+  "catalog_version": "0.3.2",
+  "source_sha256": "eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08",
+  "sections_total": 30,
+  "sections_mapped": 30,
+  "sections_missed": [],
+  "counts": {
+    "covered": 23,
+    "gap": 4,
+    "not_website": 79,
+    "unverified": 0
+  },
+  "checks_with_no_rule": [
+    "CHK-001",
+    "CHK-008",
+    "CHK-010",
+    "CHK-011",
+    "CHK-013",
+    "CHK-014",
+    "CHK-015",
+    "CHK-017",
+    "CHK-018",
+    "CHK-021",
+    "CHK-023",
+    "CHK-024"
+  ],
+  "obligations": [
+    {
+      "obligation": "The notice must be presented so it can be understood on its own, without relying on other information.",
+      "quote": "be presented and be understandable independently of any other information that has been, is or may be made available by such Data Fiduciary",
+      "applies_to": "Data Fiduciary",
+      "observable": "website",
+      "check_ids": [
+        "CHK-025"
+      ],
+      "proposed_check": "",
+      "section": "Rule 3",
+      "status": "covered"
+    },
+    {
+      "obligation": "The notice must give, in clear and plain language, a fair account of the details needed for specific and informed consent.",
+      "quote": "give, in clear and plain language, a fair account of the details necessary to enable the Data Principal to give specific and informed consent for the processing of her personal data",
+      "applies_to": "Data Fiduciary",
+      "observable": "website",
+      "check_ids": [
+        "CHK-026"
+      ],
+      "proposed_check": "",
+      "section": "Rule 3",
+      "status": "covered"
+    },
+    {
+      "obligation": "The notice must give an itemised description of the personal data processed.",
+      "quote": "an itemised description of such personal data",
+      "applies_to": "Data Fiduciary",
+      "observable": "website",
+      "check_ids": [
+        "CHK-002"
+      ],
+      "proposed_check": "",
+      "section": "Rule 3",
+      "status": "covered"
+    },
+    {
+      "obligation": "The notice must state the specified purposes of processing and describe the goods, services or uses they enable.",
+      "quote": "the specified purpose or purposes of, and specific description of the goods or services to be provided or uses to be enabled by, such processing",
+      "applies_to": "Data Fiduciary",
+      "observable": "website",
+      "check_ids": [
+        "CHK-003"
+      ],
+      "proposed_check": "",
+      "section": "Rule 3",
+      "status": "covered"
+    },
+    {
+      "obligation": "The notice must give the communication link and other means for withdrawing consent, as easily as consent was given.",
+      "quote": "withdraw her consent, with the ease of doing so being comparable to that with which such consent was given",
+      "applies_to": "Data Fiduciary",
+      "observable": "website",
+      "check_ids": [
+        "CHK-005",
+        "CHK-027",
+        "CHK-016"
+      ],
+      "proposed_check": "",
+      "section": "Rule 3",
+      "status": "covered"
+    },
+    {
+      "obligation": "The notice must give the communication link and other means for exercising the Data Principal's rights under the Act.",
+      "quote": "give, the particular communication link for accessing the website or app, or both, of such Data Fiduciary, and a description of other means, if any, using which such Data Principal may",
+      "applies_to": "Data Fiduciary",
+      "observable": "website",
+      "check_ids": [
+        "CHK-004",
+        "CHK-027"
+      ],
+      "proposed_check": "",
+      "section": "Rule 3",
+      "status": "covered"
+    },
+    {
+      "obligation": "The notice must give the communication link and other means for making a complaint to the Board.",
+      "quote": "make a complaint to the Board",
+      "applies_to": "Data Fiduciary",
+      "observable": "website",
+      "check_ids": [
+        "CHK-006",
+        "CHK-027"
+      ],
+      "proposed_check": "",
+      "section": "Rule 3",
+      "status": "covered"
+    },
+    {
+      "obligation": "On registering a Consent Manager, the Board must inform the applicant and publish the Consent Manager's particulars on its website.",
+      "quote": "register the applicant as a Consent Manager, under intimation to the applicant, and publish on its website the particulars of such Consent Manager",
+      "applies_to": "the Board",
+      "observable": "partly",
+      "check_ids": [],
+      "proposed_check": "Check that the Board's website publishes a list with the particulars of registered Consent Managers.",
+      "section": "Rule 4",
+      "status": "gap"
+    },
+    {
+      "obligation": "If it rejects an application, the Board must communicate the reasons for rejection to the applicant.",
+      "quote": "reject the application and communicate the reasons for the rejection to the applicant",
+      "applies_to": "the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 4",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Consent Manager must comply with the obligations set out in Part B of the First Schedule.",
+      "quote": "The Consent Manager shall have obligations as specified in Part B of First Schedule.",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 4",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Board must give a Consent Manager an opportunity of being heard before directing it on non-adherence.",
+      "quote": "it may, after giving an opportunity of being heard, inform the Consent Manager of such non- adherence and direct the Consent Manager to take measures to ensure adherence",
+      "applies_to": "the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 4",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Board must hear the Consent Manager and record its reasons in writing before suspending or cancelling registration.",
+      "quote": "after giving the Consent Manager an opportunity of being heard, by order, for reasons to be recorded in writing",
+      "applies_to": "the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 4",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Consent Manager must furnish information that the Board calls for.",
+      "quote": "require the Consent Manager to furnish such information as the Board may call for",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 4",
+      "status": "not_website"
+    },
+    {
+      "obligation": "When the State processes personal data to provide subsidies, benefits, services, certificates, licences or permits, it must follow the Second Schedule standards.",
+      "quote": "Processing the personal data of a Data Principal under this rule shall be done following the standards specified in Second Schedule.",
+      "applies_to": "the State and its instrumentalities",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 5",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Protect personal data, including data handled by Data Processors, with reasonable security safeguards to prevent breaches.",
+      "quote": "A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach",
+      "applies_to": "Data Fiduciary",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-019",
+        "CHK-020",
+        "CHK-032"
+      ],
+      "proposed_check": "",
+      "section": "Rule 6",
+      "status": "covered"
+    },
+    {
+      "obligation": "Secure personal data using measures such as encryption, obfuscation, masking or virtual tokens.",
+      "quote": "appropriate data security measures, such as securing of personal data through encryption, obfuscation, masking or the use of virtual tokens mapped to that personal data",
+      "applies_to": "Data Fiduciary",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-019",
+        "CHK-032"
+      ],
+      "proposed_check": "",
+      "section": "Rule 6",
+      "status": "covered"
+    },
+    {
+      "obligation": "Control access to the computer resources used by the Data Fiduciary or its Data Processor.",
+      "quote": "appropriate measures to control access to the computer resources used by such Data Fiduciary or such a Data Processor, wherever applicable",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 6",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Keep logs and monitor and review access to personal data so unauthorised access can be detected, investigated and remediated.",
+      "quote": "visibility on the accessing of such personal data, through appropriate logs, monitoring and review, for enabling detection of unauthorised access, its investigation and remediation to prevent recurrence",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 6",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Have measures such as data backups so processing can continue if data is compromised.",
+      "quote": "reasonable measures for continued processing in the event of confidentiality, integrity or availability of such personal data being compromised as a result of destruction or loss of access to personal data or otherwise, such as by way of data-backups",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 6",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Retain security logs and personal data for one year unless another law requires otherwise.",
+      "quote": "retain such logs and personal data for a period of one year, unless compliance with any law for the time being in force requires otherwise",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 6",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Include security safeguard provisions in contracts with Data Processors.",
+      "quote": "appropriate provision in the contract entered into between such Data Fiduciary and such a Data Processor, wherever applicable, for taking reasonable security safeguards",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 6",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Adopt technical and organisational measures to ensure security safeguards are effectively observed.",
+      "quote": "appropriate technical and organisational measures to ensure effective observance of security safeguards",
+      "applies_to": "Data Fiduciary",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-020"
+      ],
+      "proposed_check": "",
+      "section": "Rule 6",
+      "status": "covered"
+    },
+    {
+      "obligation": "Notify each affected Data Principal of a personal data breach without delay, in clear and plain terms, with the specified details and a contact person.",
+      "quote": "the Data Fiduciary shall, to the best of its knowledge, intimate to each affected Data Principal, in a concise, clear and plain manner and without delay",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 7",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Notify the Board without delay of a breach with its nature, extent, timing, location and likely impact.",
+      "quote": "On becoming aware of any personal data breach, the Data Fiduciary shall intimate to the Board, — (a) without delay, a description of the breach, including its nature, extent, timing and location of occurrence and the likely impact",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 7",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Within 72 hours (or longer if the Board allows) give the Board detailed information, causes, mitigation, findings, remedial measures and a report on notices to Data Principals.",
+      "quote": "within seventy-two hours of becoming aware of the breach, or within such longer period as the Board may allow on a request made in writing in this behalf",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 7",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Erase personal data after the Third Schedule period if the Data Principal does not engage, unless law requires retention.",
+      "quote": "shall erase such personal data, unless its retention is necessary for compliance with any law for the time being in force, or, for the corresponding time period specified in the Third Schedule",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 8",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Inform the Data Principal at least 48 hours before erasure that the data will be erased unless she logs in or makes contact.",
+      "quote": "At least forty-eight hours before completion of the time period for erasure of personal data under this rule, the Data Fiduciary shall inform the Data Principal that such personal data shall be erased upon completion of such period",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 8",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Retain personal data, traffic data and processing logs, including those of Data Processors, for at least one year from processing.",
+      "quote": "a Data Fiduciary shall retain, in respect of any processing of personal data undertaken by it or on its behalf by a Data Processor, such personal data, associated traffic data and other logs of the processing for a minimum period of one year from the date of such processing",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 8",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Erase such retained data and logs after the minimum period unless further retention is legally required.",
+      "quote": "after which the Data Fiduciary shall cause such personal data and logs to be erased, unless further retention is required for compliance with any other law for the time being in force or notified by the Government",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 8",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Prominently publish on the website or app the business contact information of the DPO or a person who can answer questions about processing.",
+      "quote": "Every Data Fiduciary shall prominently publish on its website or app, and mention in every response to a communication for the exercise of the rights of a Data Principal under the Act, the business contact information of the Data Protection Officer",
+      "applies_to": "Data Fiduciary",
+      "observable": "website",
+      "check_ids": [
+        "CHK-007",
+        "CHK-031"
+      ],
+      "proposed_check": "",
+      "section": "Rule 9",
+      "status": "covered"
+    },
+    {
+      "obligation": "Mention that contact information in every response to a Data Principal's rights request.",
+      "quote": "mention in every response to a communication for the exercise of the rights of a Data Principal under the Act",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 9",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Adopt measures to obtain verifiable parental consent before processing any child's personal data.",
+      "quote": "A Data Fiduciary shall adopt appropriate technical and organisational measures to ensure that verifiable consent of the parent is obtained before the processing of any personal data of a child",
+      "applies_to": "Data Fiduciary",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-012"
+      ],
+      "proposed_check": "",
+      "section": "Rule 10",
+      "status": "covered"
+    },
+    {
+      "obligation": "Check, using reliable identity and age details or an authorised virtual token, that the person claiming to be the parent is an identifiable adult.",
+      "quote": "shall observe due diligence, for checking that the individual identifying herself as the parent is an adult who is identifiable if required in connection with compliance with any law for the time being in force in India",
+      "applies_to": "Data Fiduciary",
+      "observable": "partly",
+      "check_ids": [],
+      "proposed_check": "Check that sign-up or account-creation flows ask for age and route users under 18 to a parent identity and age verification step before collecting the child's data.",
+      "section": "Rule 10",
+      "status": "gap"
+    },
+    {
+      "obligation": "When a person claims to be the lawful guardian of a person with disability, the Data Fiduciary must verify that the guardian was appointed by a court, a designated authority or a local level committee before relying on their consent.",
+      "quote": "A Data Fiduciary, while obtaining verifiable consent from an individual identifying herself as the lawful guardian of a person with disability, shall observe due diligence to verify that such guardian is appointed by a court of law, or by a designated authority or by a local level committee",
+      "applies_to": "Data Fiduciary",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-030"
+      ],
+      "proposed_check": "",
+      "section": "Rule 11",
+      "status": "covered"
+    },
+    {
+      "obligation": "A Significant Data Fiduciary must carry out a Data Protection Impact Assessment and an audit once every twelve months.",
+      "quote": "A Significant Data Fiduciary shall, once in every period of twelve months from the date on which it is notified as such or is included in the class of Data Fiduciaries notified as such, undertake a Data Protection Impact Assessment and an audit",
+      "applies_to": "Significant Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 13",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Significant Data Fiduciary must have the assessor or auditor send the Board a report of the significant observations.",
+      "quote": "A Significant Data Fiduciary shall cause the person carrying out the Data Protection Impact Assessment and audit to furnish to the Board a report containing significant observations in the Data Protection Impact Assessment and audit.",
+      "applies_to": "Significant Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 13",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Significant Data Fiduciary must verify that its technical measures, including algorithmic software used to handle personal data, are not likely to pose a risk to Data Principals' rights.",
+      "quote": "A Significant Data Fiduciary shall observe due diligence to verify that technical measures including algorithmic software adopted by it for hosting, display, uploading, modification, publishing, transmission, storage, updating or sharing of personal data processed by it are not likely to pose a risk",
+      "applies_to": "Significant Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 13",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Significant Data Fiduciary must ensure that personal data specified by the Central Government, and the traffic data about its flow, is not transferred outside India.",
+      "quote": "A Significant Data Fiduciary shall undertake measures to ensure that personal data specified by the Central Government, on the basis of the recommendations of a committee constituted by it, is processed subject to the restriction that the personal data and the traffic data pertaining to its flow is not transferred outside",
+      "applies_to": "Significant Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 13",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Data Fiduciary or Consent Manager must prominently publish on its website or app the means by which Data Principals can request to exercise their rights.",
+      "quote": "(a) the details of the means using which a Data Principal may make a request for the exercise of such rights",
+      "applies_to": "Data Fiduciary, Consent Manager",
+      "observable": "website",
+      "check_ids": [
+        "CHK-004",
+        "CHK-027",
+        "CHK-031"
+      ],
+      "proposed_check": "",
+      "section": "Rule 14",
+      "status": "covered"
+    },
+    {
+      "obligation": "The Data Fiduciary or Consent Manager must prominently publish any identifiers, such as a username, needed to identify a Data Principal making a rights request.",
+      "quote": "(b) the particulars, if any, such as the username or other identifier of such a Data Principal, which may be required to identify her under its terms of service.",
+      "applies_to": "Data Fiduciary, Consent Manager",
+      "observable": "website",
+      "check_ids": [
+        "CHK-028"
+      ],
+      "proposed_check": "",
+      "section": "Rule 14",
+      "status": "covered"
+    },
+    {
+      "obligation": "The Data Fiduciary or Consent Manager must prominently publish on its website or app the period, not exceeding ninety days, within which its grievance redressal system will respond to grievances.",
+      "quote": "Every Data Fiduciary and Consent Manager shall prominently publish on its website or app, or both, as the case may be, within a reasonable period not exceeding ninety days under its grievance redressal system",
+      "applies_to": "Data Fiduciary, Consent Manager",
+      "observable": "website",
+      "check_ids": [
+        "CHK-022",
+        "CHK-029"
+      ],
+      "proposed_check": "",
+      "section": "Rule 14",
+      "status": "covered"
+    },
+    {
+      "obligation": "The Data Fiduciary or Consent Manager must implement appropriate technical and organisational measures so that grievances are answered within the published period.",
+      "quote": "shall, for ensuring the effectiveness of the system in responding within such period, implement appropriate technical and organisational measures",
+      "applies_to": "Data Fiduciary, Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 14",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Data Fiduciary that transfers personal data outside India must meet any requirements the Central Government specifies on making that data available to a foreign State or to entities it controls.",
+      "quote": "the Data Fiduciary shall meet such requirements as the Central Government may, by general or special order, specify in respect of making such personal data available to any foreign State, or to any person or entity under the control of or any agency of such a State.",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 15",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Processing for research, archiving or statistical purposes is exempt only if it follows the standards in the Second Schedule.",
+      "quote": "The provisions of the Act shall not apply to the processing of personal data necessary for research, archiving or statistical purposes if it is carried on in accordance with the standards specified in Second Schedule.",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 16",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Central Government must set up a Search-cum-Selection Committee to recommend individuals for appointment as Chairperson.",
+      "quote": "The Central Government shall constitute a Search-cum-Selection Committee, with the Cabinet Secretary as the chairperson",
+      "applies_to": "the Central Government",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 17",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Central Government must set up a Search-cum-Selection Committee to recommend individuals for appointment as Members other than the Chairperson.",
+      "quote": "to recommend individuals for appointment as a Member other than the Chairperson",
+      "applies_to": "the Central Government",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 17",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Central Government must appoint the Chairperson and Members after considering the suitability of the recommended individuals.",
+      "quote": "The Central Government shall, after considering the suitability of individuals recommended by the Search-cum-Selection Committee, appoint the Chairperson or other Member, as the case may be.",
+      "applies_to": "the Central Government",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 17",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Chairperson must fix the date, time and place of Board meetings, approve the agenda and have notice of it issued.",
+      "quote": "The Chairperson shall fix the date, time and place of meetings of the Board, approve the items of agenda therefor, and cause notice specifying the same to be issued",
+      "applies_to": "the Board (Chairperson)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 19",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Questions before a Board meeting must be decided by a majority of the votes of Members present and voting.",
+      "quote": "All questions which come up before any meeting of the Board shall be decided by a majority of the votes of Members present and voting",
+      "applies_to": "the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 19",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Member with an interest in an item of business must not take part in or vote on it.",
+      "quote": "If a Member has an interest in any item of business to be transacted at a meeting of the Board, she shall not participate in or vote on the same",
+      "applies_to": "the Board (Members)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 19",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Emergency action by the Chairperson must be recorded with written reasons, communicated to all Members within seven days and placed before the Board for ratification.",
+      "quote": "which shall be communicated within seven days to all Members and laid before the Board for ratification at its next meeting",
+      "applies_to": "the Board (Chairperson)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 19",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Board must finish an inquiry within six months, extendable by up to three months at a time with written reasons.",
+      "quote": "The inquiry by the Board shall be completed within a period of six months from the date of receipt of the intimation, complaint, reference or direction under section 27 of the Act",
+      "applies_to": "the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 19",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Board must function as a digital office.",
+      "quote": "The Board shall function as a digital office",
+      "applies_to": "the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 20",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Board must obtain the Central Government's prior approval before appointing officers and employees.",
+      "quote": "The Board may, with previous approval of the Central Government, appoint such officers and employees as it may deem necessary",
+      "applies_to": "the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 21",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Board's officers and employees must serve on the terms and conditions set out in the Sixth Schedule.",
+      "quote": "The terms and conditions of service of officers and employees of the Board shall be such as are specified in Sixth Schedule.",
+      "applies_to": "the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 21",
+      "status": "not_website"
+    },
+    {
+      "obligation": "An appeal against a Board order must be filed in digital form.",
+      "quote": "it shall be filed in digital form as the Appellate Tribunal may decide",
+      "applies_to": "Appellant (person aggrieved by Board order)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 22",
+      "status": "not_website"
+    },
+    {
+      "obligation": "An appeal must be accompanied by the prescribed fee, paid digitally, unless the Chairperson reduces or waives it.",
+      "quote": "shall be accompanied by fee of like amount as is applicable in respect of an appeal filed under the Telecom Regulatory Authority of India Act, 1997",
+      "applies_to": "Appellant (person aggrieved by Board order)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 22",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Appellate Tribunal must be guided by the principles of natural justice.",
+      "quote": "shall be guided by the principles of natural justice and, subject to the provisions of the Act, may regulate its own procedure",
+      "applies_to": "Appellate Tribunal",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 22",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Appellate Tribunal must function as a digital office.",
+      "quote": "shall function as a digital office",
+      "applies_to": "Appellate Tribunal",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 22",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Data Fiduciary or intermediary must furnish information called for by the Central Government within the specified period.",
+      "quote": "require any Data Fiduciary or intermediary to furnish such information as may be called for, within the specified period",
+      "applies_to": "Data Fiduciary; intermediary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 23",
+      "status": "not_website"
+    },
+    {
+      "obligation": "When so required, a Data Fiduciary or intermediary must not disclose that it furnished the information without prior written permission.",
+      "quote": "the Central Government may require the Data Fiduciary or intermediary to not disclose such furnishing to affected Data Principal or any other person except with the previous permission, in writing, of the authorised person",
+      "applies_to": "Data Fiduciary; intermediary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Rule 23",
+      "status": "not_website"
+    },
+    {
+      "obligation": "A Consent Manager applicant must be an Indian company with sound finances, net worth of at least two crore rupees, and adequate capacity.",
+      "quote": "The applicant is a company incorporated in India.",
+      "applies_to": "Consent Manager (applicant)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The applicant's directors and senior management must have a reputation for fairness and integrity.",
+      "quote": "The directors, key managerial personnel and senior management of the applicant company are individuals with a general reputation and record of fairness and integrity.",
+      "applies_to": "Consent Manager (applicant)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The applicant's memorandum and articles must require adherence to the conflict-of-interest obligations, amendable only with Board approval.",
+      "quote": "contain provisions requiring that the obligations under items 9 and 10 of Part B are adhered to",
+      "applies_to": "Consent Manager (applicant)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The applicant's consent platform and safeguards must be independently certified against the Board's published standards.",
+      "quote": "It is independently certified that— (a) the interoperable platform of the applicant to enable the Data Principal to give, manage, review and withdraw her consent is consistent with such data protection standards",
+      "applies_to": "Consent Manager (applicant)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must let Data Principals give consent to onboarded Data Fiduciaries, either directly or through another onboarded Data Fiduciary.",
+      "quote": "The Consent Manager shall enable a Data Principal using its platform to give consent to the processing of her personal data by a Data Fiduciary onboarded onto such platform",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must share personal data in a way that keeps the contents unreadable by itself.",
+      "quote": "The Consent Manager shall ensure that the manner of making available the personal data or its sharing is such that the contents thereof are not readable by it.",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must keep a record of consents, notices and data sharing on its platform.",
+      "quote": "The Consent Manager shall maintain on its platform a record of the following",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must give Data Principals access to the record and provide it in machine-readable form on request.",
+      "quote": "shall give the Data Principal using such platform access to such record",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must retain the record for at least seven years.",
+      "quote": "shall maintain such record for at least seven years",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must run a website or app as the primary means of accessing its services.",
+      "quote": "The Consent Manager shall develop and maintain a website or app, or both, as the primary means through which a Data Principal may access the services provided by the Consent Manager.",
+      "applies_to": "Consent Manager",
+      "observable": "partly",
+      "check_ids": [],
+      "proposed_check": "For a registered Consent Manager, verify that a public website or app exists through which Data Principals can access its consent services.",
+      "section": "First Schedule",
+      "status": "gap"
+    },
+    {
+      "obligation": "The Consent Manager must not sub-contract or assign its obligations.",
+      "quote": "The Consent Manager shall not sub-contract or assign the performance of any of its obligations under the Act and these rules.",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must take reasonable security safeguards to prevent personal data breach.",
+      "quote": "The Consent Manager shall take reasonable security safeguards to prevent personal data breach.",
+      "applies_to": "Consent Manager",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-019",
+        "CHK-020",
+        "CHK-032"
+      ],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "covered"
+    },
+    {
+      "obligation": "The Consent Manager must act in a fiduciary capacity towards the Data Principal.",
+      "quote": "The Consent Manager shall act in a fiduciary capacity in relation to the Data Principal.",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must avoid conflicts of interest with Data Fiduciaries and have measures to prevent them.",
+      "quote": "The Consent Manager shall avoid conflict of interest with Data Fiduciaries, including in respect of their promoters and key managerial personnel.",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Consent Manager must publish, in an easily accessible way on its website or app, its promoters, directors, management, significant shareholders and related body corporates.",
+      "quote": "The Consent Manager shall publish in an easily accessible manner, on its website or app, or both, as the case may be, information regarding: — (a) the promoters, directors, key managerial personnel and senior management",
+      "applies_to": "Consent Manager",
+      "observable": "website",
+      "check_ids": [],
+      "proposed_check": "On a Consent Manager's site, check for an easily accessible page listing its promoters, directors, key managerial personnel, senior management, shareholders above 2%, and body corporates in which its leaders hold over 2%.",
+      "section": "First Schedule",
+      "status": "gap"
+    },
+    {
+      "obligation": "The Consent Manager must have audit mechanisms and report audit outcomes to the Board.",
+      "quote": "The Consent Manager shall have in place effective audit mechanisms to review, monitor, evaluate and report the outcome of such audit to the Board",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Control of the Consent Manager company must not be transferred without the Board's prior approval.",
+      "quote": "The control of the company registered as the Consent Manager shall not be transferred by way of sale, merger or otherwise, except with the previous approval of the Board",
+      "applies_to": "Consent Manager",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "First Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Processing must be lawful and limited to the specified uses or purposes.",
+      "quote": "Processing is carried out in a lawful manner",
+      "applies_to": "the State and its instrumentalities; Data Fiduciary processing under section 17(2)(b)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Second Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Processing must be limited to the personal data necessary for those uses or purposes.",
+      "quote": "Processing is limited to such personal data as is necessary for such uses or achieving such purposes",
+      "applies_to": "the State and its instrumentalities; Data Fiduciary processing under section 17(2)(b)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Second Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Reasonable efforts must be made to keep personal data complete, accurate and consistent.",
+      "quote": "Processing is done while making reasonable efforts to ensure the completeness, accuracy and consistency of personal data",
+      "applies_to": "the State and its instrumentalities; Data Fiduciary processing under section 17(2)(b)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Second Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Personal data must be retained only as long as required for the purposes or by law.",
+      "quote": "Personal data is retained till required for such uses or achieving such purposes, as the case may be, or for compliance with any law",
+      "applies_to": "the State and its instrumentalities; Data Fiduciary processing under section 17(2)(b)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Second Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Reasonable security safeguards must be in place to prevent personal data breach, including by Data Processors.",
+      "quote": "Reasonable security safeguards to prevent personal data breach to protect personal data in the possession or under control of the Data Fiduciary",
+      "applies_to": "the State and its instrumentalities; Data Fiduciary processing under section 17(2)(b)",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-019",
+        "CHK-020",
+        "CHK-032"
+      ],
+      "proposed_check": "",
+      "section": "Second Schedule",
+      "status": "covered"
+    },
+    {
+      "obligation": "For section 7(b) processing, the Data Principal must be informed and given the business contact information of a person who can answer questions about the processing.",
+      "quote": "giving the business contact information of a person who is able to answer on behalf of the Data Fiduciary the questions of the Data Principal about the processing of her personal data",
+      "applies_to": "the State and its instrumentalities",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-007"
+      ],
+      "proposed_check": "",
+      "section": "Second Schedule",
+      "status": "covered"
+    },
+    {
+      "obligation": "For section 7(b) processing, the Data Principal must be given the website or app link and other means for exercising her rights.",
+      "quote": "specifying the particular communication link for accessing the website or app, or both, of such Data Fiduciary, and a description of other means, if any, using which such Data Principal may exercise her rights",
+      "applies_to": "the State and its instrumentalities",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-027",
+        "CHK-004"
+      ],
+      "proposed_check": "",
+      "section": "Second Schedule",
+      "status": "covered"
+    },
+    {
+      "obligation": "The person determining the purpose and means of processing must be accountable for observing these standards.",
+      "quote": "Accountability of the person who alone or in conjunction with other persons determines the purpose and means of processing of personal data",
+      "applies_to": "the State and its instrumentalities; Data Fiduciary processing under section 17(2)(b)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Second Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Large e-commerce platforms with at least two crore registered users in India must erase a user's personal data three years after the user last interacted with them, except data needed for account access or stored virtual tokens.",
+      "quote": "Data Fiduciary who is an e-commerce entity having not less than two crore registered users in India.",
+      "applies_to": "Data Fiduciary (e-commerce entity with at least two crore registered users in India)",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-009"
+      ],
+      "proposed_check": "",
+      "section": "Third Schedule",
+      "status": "covered"
+    },
+    {
+      "obligation": "Online gaming intermediaries with at least fifty lakh registered users in India must erase a user's personal data three years after the user last interacted with them, except data needed for account access or stored virtual tokens.",
+      "quote": "Data Fiduciary who is an online gaming intermediary having not less than fifty lakh registered users in India.",
+      "applies_to": "Data Fiduciary (online gaming intermediary with at least fifty lakh registered users in India)",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-009"
+      ],
+      "proposed_check": "",
+      "section": "Third Schedule",
+      "status": "covered"
+    },
+    {
+      "obligation": "Social media intermediaries with at least two crore registered users in India must erase a user's personal data three years after the user last interacted with them, except data needed for account access or stored virtual tokens.",
+      "quote": "Data Fiduciary who is a social media intermediary having not less than two crore registered users in India.",
+      "applies_to": "Data Fiduciary (social media intermediary with at least two crore registered users in India)",
+      "observable": "partly",
+      "check_ids": [
+        "CHK-009"
+      ],
+      "proposed_check": "",
+      "section": "Third Schedule",
+      "status": "covered"
+    },
+    {
+      "obligation": "Clinical establishments, mental health establishments and healthcare professionals relying on this exemption may process a child's data only to provide health services, to the extent needed to protect her health.",
+      "quote": "Processing is restricted to provision of health services to the child by such establishment or professional, to the extent necessary for the protection of her health.",
+      "applies_to": "Data Fiduciary (clinical establishment, mental health establishment or healthcare professional)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Allied healthcare professionals relying on this exemption may process a child's data only to support the recommended treatment and referral plan, to the extent needed to protect her health.",
+      "quote": "Processing is restricted to supporting implementation of any healthcare treatment and referral plan",
+      "applies_to": "Data Fiduciary (allied healthcare professional)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Educational institutions may track and behaviourally monitor children only for their educational activities or for the safety of enrolled children.",
+      "quote": "Processing is restricted to tracking and behavioural monitoring— (a) for the educational activities of such institution; or (b) in the interests of safety of children enrolled with such institution.",
+      "applies_to": "Data Fiduciary (educational institution)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Crèche and day care carers may track and behaviourally monitor children only in the interests of the children's safety.",
+      "quote": "Processing is restricted to tracking and behavioural monitoring in the interests of safety of children entrusted in the care of such institution, crèche or centre.",
+      "applies_to": "Data Fiduciary (crèche or child day care carer)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Child transport providers may track children's location only for their safety, and only while they travel to and from the institution.",
+      "quote": "Processing is restricted to tracking the location of such children, in the interests of their safety, during the course of their travel to and from such institution, crèche or centre.",
+      "applies_to": "Data Fiduciary (child transport provider engaged by an institution)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Processing of a child's data to exercise powers or duties under law in the child's interests must be limited to what is necessary for that purpose.",
+      "quote": "Processing is restricted to the extent necessary for such exercise, performance or discharge.",
+      "applies_to": "Data Fiduciary (including the State)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Processing of a child's data to provide subsidies, benefits, services, certificates, licences or permits must be limited to what is necessary for that provision.",
+      "quote": "Processing is restricted to the extent necessary for such provision or issuance.",
+      "applies_to": "Data Fiduciary (including the State)",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Processing of a child's data to create an email account must be limited to what is necessary to create an account used only for email communication.",
+      "quote": "Processing is restricted to the extent necessary for creating such user account, the use of which is limited to communication by email.",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Real-time location processing of a child must be limited to tracking for her safety, protection or security.",
+      "quote": "Processing is restricted to the tracking of real-time location of such child, in the interest of her safety and protection or security.",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Processing of a child's data to keep harmful information, services or advertisements away from her must be limited to what is necessary for that purpose.",
+      "quote": "Processing is restricted to the extent necessary to ensure that such information, service or advertisement is not accessible to the child.",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Processing to confirm that a user is not a child, or to carry out rule 10 due diligence, must be limited to what is necessary for that purpose.",
+      "quote": "Processing is restricted to the extent necessary for such confirmation or observance.",
+      "applies_to": "Data Fiduciary",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fourth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Board Chairperson and Members must avoid conflicts of interest and must not hold interests likely to prejudice their functions.",
+      "quote": "The Chairperson and every other Member shall ensure absence of conflict of interest in the performance of the functions of her office and shall not have any such financial or other interests as are likely to prejudicially affect the performance of the functions of such office.",
+      "applies_to": "Chairperson and Members of the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fifth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Board Chairperson and Members may tour outside India only in line with Central Government guidelines.",
+      "quote": "The Chairperson and every other Member may undertake tour outside India only in accordance with guidelines or instructions issued by the Central Government",
+      "applies_to": "Chairperson and Members of the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fifth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Service matters not expressly covered by these rules must be referred to the Central Government for a final decision.",
+      "quote": "Any matter relating to the conditions of service of the Chairperson or any other Member, in respect of which no express provision has been made in these rules, shall be referred to the Central Government for its decision",
+      "applies_to": "The Board / the Central Government",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Fifth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "The Board may appoint officers and employees on deputation only under the applicable rules and guidelines, and for no more than five years.",
+      "quote": "appoint officers and employees on deputation from the Central Government, a State Government, an autonomous body under the overall control of the Central Government or a State Government, a statutory body, or a public sector enterprise, for a period not exceeding five years.",
+      "applies_to": "The Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Sixth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Board officers and employees are bound by the Civil Service (Conduct) Rules, 1964.",
+      "quote": "The provisions of the Civil Service (Conduct) Rules, 1964 shall apply to the officers and employees",
+      "applies_to": "Officers and employees of the Board",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Sixth Schedule",
+      "status": "not_website"
+    },
+    {
+      "obligation": "Service matters for deputed staff that are not expressly covered must be referred to the Central Government for a final decision.",
+      "quote": "in respect of which no express provision has been made in these rules, shall be referred to the Central Government for its decision, and the decision of the Central Government on the same shall be final.",
+      "applies_to": "The Board / the Central Government",
+      "observable": "not_website",
+      "check_ids": [],
+      "proposed_check": "",
+      "section": "Sixth Schedule",
+      "status": "not_website"
+    }
+  ]
+}

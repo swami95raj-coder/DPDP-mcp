@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><title>Ignores choice</title></head><body>
+<h1>Shop</h1>
+<div id="cookie-banner" style="position:fixed;bottom:0;left:0;right:0;background:#eee;padding:12px">
+We use cookies. <button id="acc">Accept all</button> <button id="rej">Reject all</button></div>
+<script>
+function track(){ document.cookie = "_ga=GA1.2.9; path=/"; fetch("https://www.google-analytics.com/g/collect?v=2").catch(function(){}); }
+var b = document.getElementById("cookie-banner");
+document.getElementById("rej").onclick = function(){ b.style.display = "none"; track(); };
+document.getElementById("acc").onclick = function(){ b.style.display = "none"; track(); };
+</script></body></html>

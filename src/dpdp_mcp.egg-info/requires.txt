@@ -1,0 +1,11 @@
+mcp<2,>=1.2
+playwright>=1.40
+pyyaml>=6
+certifi
+pypdf>=4
+anthropic>=1.0
+
+[dev]
+pytest
+pytest-cov
+ruff
